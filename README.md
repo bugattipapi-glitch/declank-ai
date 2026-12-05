@@ -19,13 +19,16 @@ Open http://127.0.0.1:4173.
 - `public/app.js`: pixel scene, sign behavior, copy diagnostic and page interactions
 - `public/assets/`: images, gameplay captures, the wordmark font and `share.png` (the link-preview image)
 - `public/favicon.svg`: browser tab icon
+- `public/robots.txt`, `public/sitemap.xml`: crawler access and the page list for search engines
+- `public/llms.txt`: plain-text summary of the business for AI assistants. Update it whenever offers or prices on the page change
+- Structured business data (schema.org JSON-LD) lives in the `<head>` of `public/index.html`; keep its prices in step with the page
 - `vercel.json`: static deployment configuration, with `public` as the output directory
 
 There is no package installation or build step. Import this repository into Vercel using the Other preset. Git integration can deploy changes from the production branch and create previews for other branches.
 
 ## Preview status
 
-The live intake form posts to FormSubmit for delivery to jason@declank.ai. The destination inbox must confirm FormSubmit’s activation email once. The email field sets the reply address. Search indexing is disabled in the preview. The custom domain is not connected by this project configuration.
+The live intake form posts to FormSubmit for delivery to jason@declank.ai. The destination inbox must confirm FormSubmit’s activation email once. The email field sets the reply address. Search engines and AI assistants are allowed to crawl the site (`public/robots.txt`). Vercel still marks branch previews as noindex on its own. The custom domain is not connected by this project configuration.
 
 ## Asset notes
 
@@ -41,4 +44,4 @@ The page leads with AI slop as the hook, then widens to AI adoption across the b
 
 Hero scene: a man stands under a streetlight that flickers and sometimes stays off; when it's dark only his amber replicant eyes show. The Tucson cactus sign is fixed on the left side of the page throughout, showing through the section backgrounds.
 
-Placeholders to confirm before launch: the AI Game Plan price, the two-business-day reply time, and the `og:image` address (currently the vercel.app URL).
+Placeholders to confirm: the AI Game Plan price and the two-business-day reply time.
