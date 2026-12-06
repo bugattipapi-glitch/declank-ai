@@ -1,0 +1,598 @@
+# Replicant Repair (declank.ai)
+
+> Replicant Repair is a one-person AI repair shop and trainer for small businesses in Tucson, Arizona. We clean up the low-effort "slop" customers can feel (robotic messages, generic posts, template websites, automations that quietly broke), then coach the business to use AI with purpose. Every job is a one-off, fixed-price project. No retainers or monthly plans.
+
+Run by Jason, who comes from business operations and software implementation, not programming. Serves Tucson, Oro Valley, Marana, Sahuarita, Vail and the Catalina Foothills in person, and businesses anywhere remotely. "Declank" is the name of the method and the website; Replicant Repair is the company.
+
+## How to start
+
+- [Free check intake form](https://declank.ai/#slop-check): pick a Slop Check (what customers see) or an AI Checkup (how the business works). Reply within two business days with one observation, a suggested fix and a price.
+- Email: jason@declank.ai
+
+## Prices at a glance
+
+- Slop Check and AI Checkup: free
+- Quick Repair: from $150 (one 90-minute session, paid on the day)
+- AI Game Plan: from $350
+- Owner Coaching: from $450 (three sessions)
+- Team Workshop: from $500 (two hours, up to ten staff)
+- Voice Reset: from $750
+- Workflow Repair: from $1,000
+- Ghost in the Machine (full-site copy repair): from $1,500
+- Tune-Up: $150–$300 per visit
+- Robot Rehab public workshops: from $49 per seat
+
+Larger projects are 50% up front and 50% on delivery. Every build ends with a handover the business keeps and a 30-day window to fix issues with the agreed repair.
+
+## Not offered
+
+- Monthly content, retainers or memberships
+- Custom software, or websites that need heavy or custom functionality
+- Chatbots that answer customers with no person reviewing
+- Work involving patient records, client financial or legal records, or payment data
+- Spanish-language or bilingual work
+
+
+
+# The Slop Check
+
+Source: https://declank.ai/slop-check
+
+> A free look at what your customers see online, with one fix you can use whether or not you hire us.
+
+- **Price:** Free
+- **Your part:** Send a link to your page, profile or site
+- **You get back:** One observation, a suggested fix and a price
+- **Reply:** Within two business days
+
+Slop is anything low-effort a customer can feel: the caption that could belong to any business in town, the same reply pasted under every review, the photo of food you've never served. The Slop Check shows you where it is on your pages and what to do about it.
+
+## What we look at
+
+- Social posts and captions
+- Replies to Google and other reviews
+- The first screen of your website and your About section
+- Photos, especially food, product and team shots
+- What AI assistants say when a customer asks who to call
+
+## The three readings
+
+**Sounds fake.** How much of your writing could belong to anyone. We count it, for example "7 of your last 10 captions would fit any café in Tucson," and show you which ones.
+
+**Looks fake.** Images that don't hold up: melted signs, extra fingers, dishes that don't look like what's on the plate, stock photos of a team that isn't yours.
+
+**Gets recommended.** We ask ChatGPT, Google's AI Mode and Claude three questions a customer might ask, like "Who's a good bookkeeper in Tucson for a small business?" That's nine answers. We count how often your business comes up and what the assistants say about you.
+
+Each reading is a count of what's visible. We never claim to know whether AI wrote something. Plenty of copy written by people sounds just as robotic.
+
+## What you get back
+
+One observation (the thing most likely costing you customers), one suggested fix and a price if you'd like us to do it with you. No 40-page audit and no scare tactics. If the fix is something you can do yourself in ten minutes, we'll say so.
+
+## Who it's for
+
+Restaurants, cafés, shops, offices and service businesses in Tucson, Oro Valley, Marana, Sahuarita, Vail and the Catalina Foothills. Outside the area, we do it remotely.
+
+## Not sure it's your content?
+
+If the problem is behind the counter, like inquiries nobody answers, details retyped between tools or an AI subscription nobody uses, the [AI Checkup](/ai-checkup) is the better fit. You can also pick "Not sure yet" on the form and we'll choose.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# The AI Checkup
+
+Source: https://declank.ai/ai-checkup
+
+> A free, casual conversation about how your business runs and where AI could take work off your desk.
+
+- **Price:** Free
+- **Format:** A short call, or a visit to your place of business
+- **You get back:** One observation, a suggested fix and a price
+- **Reply:** Within two business days
+
+Most small businesses already pay for an AI tool. Far fewer can say what it does for them. The AI Checkup is where we find out together, without a sales deck.
+
+## When it helps
+
+- "We pay for ChatGPT and I'm not sure what it does for us."
+- "There must be a better way to do this."
+- The phone rings with the same five questions every day.
+- Someone types the same details into two or three different tools.
+- An automation someone set up a year ago quietly stopped working.
+- Everyone on the team uses AI their own way, and nobody shares what works.
+
+## What we look at
+
+- **The tools you already pay for**, and which features nobody has switched on
+- **How the team uses them:** shared prompts and templates, or everyone on their own
+- **Guardrails:** what AI should never touch in your business, and whether anyone has written that down
+- **Where information lives,** and whether your tools talk to each other
+- **The one task everyone avoids**
+
+## AI readiness is more than a subscription
+
+Being ready for AI isn't about having a login. It's whether anyone has decided what the tool is for, what it's allowed to do and how you'll know it's working. The Checkup shows where you stand on each of those and what to do first.
+
+## What happens next
+
+You get one observation, one suggested fix and one price. Common next steps are a [Quick Repair](/quick-repair) for a single task, an [AI Game Plan](/workflow-repair) when there are several competing priorities, or [Owner Coaching](/ai-training) if you want to learn to do it yourself. You can also stop there. The fix is yours either way.
+
+## How we handle your information
+
+We don't need customer data for a Checkup. When we do build something, customer details stay in your own accounts and we don't paste them into AI tools. Financial, legal and health records stay out of every AI tool.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# Quick Repair
+
+Source: https://declank.ai/quick-repair
+
+> One 90-minute session to fix one thing your team keeps retyping, set up in a tool you already use.
+
+- **Price:** From $150, paid on the day
+- **Time:** One 90-minute session
+- **You keep:** The template and the guides for using it
+- **Credit:** The fee counts toward a bigger job booked within 30 days
+
+A Quick Repair is the smallest useful job we do. It proves the fix works on your real work before you spend more, and it leaves you with something your team uses the next morning.
+
+## How it works
+
+1. **Bring one reply your team keeps retyping.** A quote follow-up, an appointment reminder, the "what are your hours" answer, the thank-you after a job.
+2. **We rewrite it with you** so it sounds like your business, not a vending machine.
+3. **We set it up in a tool you already use:** your email, phone, booking system or AI assistant.
+4. **We walk one staff member through sending it,** so it doesn't depend on us.
+
+## Other things a Quick Repair can cover
+
+- Rewriting automated texts and emails that sound robotic
+- The first screen of your homepage and your About paragraph
+- A review-reply kit your team can use for good and bad reviews
+- A Google Business Profile cleanup
+- A listings cleanup, so your name, address, phone and hours match everywhere
+- A house assistant: Claude or ChatGPT loaded with your voice, prices and common questions, plus a 20-minute lesson
+- A photo swap, with a shot list for replacing images that don't hold up
+- One broken thing fixed
+
+## What it isn't
+
+A Quick Repair is one task in one session. If the free check turns up something bigger, like a whole site's copy or a workflow across several tools, we'll quote that separately. If you book it within 30 days, your Quick Repair fee counts toward it.
+
+## Payment
+
+Quick Repairs are paid in full on the day. There's nothing to sign up for and nothing recurring.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# Get your voice back
+
+Source: https://declank.ai/content-repair
+
+> When your posts, emails and review replies could belong to any business in town, customers notice. We make them sound like the people behind yours.
+
+- **Voice Reset:** From $750
+- **Ghost in the Machine:** From $1,500
+- **Payment:** 50% up front, 50% on delivery
+- **After delivery:** 30 days to fix issues with the agreed work
+
+## Voice Reset (from $750)
+
+For everything you write next. You get a practical voice guide, a short list of content themes that only your business can talk about, and reusable templates for posts, emails and review replies. It's written so your team, or the AI assistant your team uses, can write like you without starting from a blank page.
+
+## Ghost in the Machine (from $1,500)
+
+A full-site copy repair. We review up to ten pages, agree with you on what to keep, rewrite the thin copy and flag images that need replacing. The result reads like a real business with real people, because it is one.
+
+## What we fix
+
+- **Words nobody says out loud:** "elevate," "embark," "solutions," "exceptional experience"
+- **The same reply under every review,** whatever the customer actually said
+- **Captions in a business suit:** a manifesto for a Tuesday lunch special
+- **The blog farm:** plenty of posts, nothing only your business could have written
+- **Images that don't hold up:** AI pictures or stock photos that don't match what you sell
+
+## What it sounds like after
+
+**Before:** "We are committed to providing comprehensive coverage solutions tailored to your unique needs."
+
+**After:** "Just bought a house in Tucson? We'll walk you through monsoon and flood coverage before you need it."
+
+The second one is specific, local and sounds like a person. That's the whole job.
+
+## What we don't do
+
+We don't write your posts every month. We fix what's there, give your team the guide and templates, and get out of the way. If something needs a refresh later, a [Tune-Up](/workflow-repair) covers it.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# Put AI to work where it helps
+
+Source: https://declank.ai/workflow-repair
+
+> We connect the steps between an inquiry and a reply using tools your team already opens every day, and a person stays in charge of anything that matters.
+
+- **Workflow Repair:** From $1,000
+- **AI Game Plan:** From $350
+- **Tune-Up:** $150–$300 per visit
+- **Payment:** 50% up front, 50% on delivery (Tune-Ups paid on the day)
+
+## Workflow Repair (from $1,000)
+
+We set up the steps that keep slipping: review replies, new inquiries and follow-ups. We build in your accounts and tools, test with real examples and let the person who does the work try it before we call it done.
+
+Things it often covers:
+
+- A missed call gets a text back with your booking link.
+- A quote nobody followed up on shows up as a reminder for staff, with a draft ready to send.
+- Review replies are drafted in your voice for someone to approve.
+- New inquiry emails are sorted and drafted, so the answer goes out the same day.
+
+## Who presses send
+
+A person approves the workflow, the wording and the direction. AI can run the low-risk parts you're comfortable with, like a fixed message you approved once. Anything written fresh for one customer, and anything about prices, complaints, refunds, payments, health or legal matters, stays with a person. We'd rather build something a little slower that you trust than something fast that embarrasses you.
+
+## AI Game Plan (from $350)
+
+For when there are several competing priorities and you're not sure where to start. We map how the work happens today, rank the opportunities and hand you a written sequence and scope for the first build. You can build it with us, with someone else or yourself.
+
+## Tune-Up ($150–$300 per visit)
+
+Tools change and templates go stale. Book a return visit when something needs refreshing or your team wants to adjust the setup. We suggest one about 90 days after a build.
+
+## What you keep
+
+Every build ends with a one-page sheet called "how this works and how to turn it off," the guides your team needs, and 30 days in which we fix issues with the agreed work. New workflows or changes in scope get their own quote.
+
+## What we don't build
+
+We don't build custom software, and we don't build chatbots that answer your customers with nobody checking. We set up assistants your team uses to draft, so the person sending stays in control.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# Help your team get comfortable with AI
+
+Source: https://declank.ai/ai-training
+
+> Training built around the work your team already does, not a slideshow about the future.
+
+- **Team Workshop:** From $500, two hours, up to ten staff
+- **Owner Coaching:** From $450, three one-on-one sessions
+- **Robot Rehab:** From $49 a seat, small public groups
+- **Where:** Your place of business, a local venue or video call
+
+We work like a personal trainer. We start with your goals, build the habits around your own work, and aim to make ourselves less necessary.
+
+## Team Workshop (from $500)
+
+Two hours for up to ten staff. Each person brings one task they do every week, like a customer email, a report or a schedule, and practices it with AI during the session. Everyone leaves with the shared prompts, the review steps and one task that already takes less time.
+
+## Owner Coaching (from $450)
+
+Three one-on-one sessions on your own tasks and questions. Good for owners who want to understand what AI can do before they hand anything to the team, or who want a second set of eyes on the setup they already have.
+
+## Robot Rehab public workshops (from $49 a seat)
+
+Small-group sessions for owners and staff from different businesses. Practical, a little blunt and very hands-on. To hear when dates are set, tick "Robot Rehab dates" on the [intake form](/#slop-check).
+
+## What people leave with
+
+- Prompts and templates written for your business, saved where the team can find them
+- A simple review step, so nothing goes out unchecked
+- A clear list of what AI should never touch in your business
+- At least one recurring task that's already faster
+
+## Tools we teach
+
+Claude and ChatGPT assistants, AI features inside the office tools you already pay for, and AI site builders. We recommend a paid plan for anyone using AI seriously at work. The free versions are fine for trying things out, not for running a business on.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# How can a small business in Tucson actually use AI?
+
+Source: https://declank.ai/answers/how-small-businesses-use-ai
+
+> Start with one task your team repeats every week. For most small businesses, AI helps most in three places, which are customer messages, repetitive office work and getting the team working the same way. Keep a person in charge of anything involving money, health, legal matters or an upset customer.
+
+AI plugs into almost any business. Whether you run a dry cleaner, a dental office or a restaurant, the question is the same: what do you do over and over that a good assistant could draft, sort or remind you about?
+
+## Three places it helps most
+
+**Customer messages.** Review replies, quote follow-ups, appointment reminders and answers to the same five questions. AI drafts them in your voice and a person sends them.
+
+**Repetitive office work.** Summarizing notes, sorting inquiries, turning a messy email into a task list and moving details between tools so nobody retypes them.
+
+**Getting the team on the same page.** Shared prompts and templates, so everyone gets the same quality instead of each person inventing their own way.
+
+## What that looks like in different businesses
+
+- **Dry cleaner:** a friendly "your order's ready" text that doesn't read like a receipt.
+- **Dental office:** reminder messages and review replies that sound like the front desk, not a call center.
+- **HVAC or plumbing:** a text back after every missed call, and a nudge to follow up on open quotes.
+- **Restaurant:** specials posts that say what's actually on the plate, with real photos.
+- **Insurance or real estate office:** first drafts of routine client emails, checked by an agent before they go.
+
+## Where not to use it
+
+- Prices and quotes that go out without a person checking them
+- Patient, financial or legal records, which shouldn't go into AI tools at all
+- Any reply to an upset customer that posts on its own
+- Anything you couldn't explain to a customer if they asked how it was made
+
+## How to start this week
+
+1. Pick one task you repeat every week.
+2. Write down how you do it today, step by step.
+3. Try it with a paid AI plan. The free versions are fine for experimenting but not for running a business on.
+4. Keep a person on "send" until you trust the result.
+
+If you'd like help picking the first task, the [AI Checkup](/ai-checkup) is free.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# What is AI slop, and how do you spot it on a business's page?
+
+Source: https://declank.ai/answers/what-is-ai-slop
+
+> AI slop is low-effort content that customers can feel, like captions that could belong to anyone, the same reply under every review, or photos that don't match what's sold. It isn't always made by AI. The fix is the same either way, which is specific, accurate words and real photos.
+
+"Slop" started as a word for the flood of cheap AI-generated content online. For a small business, the useful definition is broader. It's anything low-effort a customer or employee can feel, whether a person or a machine made it. A template website nobody touched counts. So does a reminder text that sounds like a vending machine.
+
+## The six signs
+
+1. **Words nobody says out loud.** "Elevate your experience." "Embark on a journey." If you wouldn't say it across the counter, don't post it. *Fix:* write the way you'd explain it to a customer standing in front of you.
+2. **Images that don't hold up.** Extra fingers, melted signs, food that looks nothing like the plate. *Fix:* a phone photo of the real thing, in decent light, beats a perfect fake.
+3. **The same reply to every review.** "Thank you for your valuable feedback" under a five-star review and a one-star complaint alike. *Fix:* mention one detail the customer actually said.
+4. **The blog farm.** Lots of posts like "The Ultimate Guide to Everything," none of which only your business could have written. *Fix:* fewer posts, each about something you know from your own work in your own town.
+5. **Captions in a business suit.** A manifesto for a Tuesday lunch special. *Fix:* say what it is, when and why someone should care.
+6. **Confidently wrong answers.** A chatbot or auto-reply that invents prices, policies or promises. *Fix:* keep a person on anything involving money or commitments.
+
+## Why it matters for a small business
+
+Customers decide quickly whether a business seems real. Generic copy and fake-looking photos make you blend in with everyone else at best, and make you look careless at worst. AI assistants that recommend local businesses also need specific, consistent facts about you to work with. A page that could describe any business gives them nothing to go on.
+
+## Is all AI content slop?
+
+No. We use AI every day. The problem is generic, inaccurate or unreviewed work reaching customers. AI used with a clear voice guide, your real facts and a person reviewing the result is a good way to write faster without sounding like a robot.
+
+## A two-minute self-test
+
+- **Read it out loud.** If you'd never say it, rewrite it.
+- **Swap in a competitor's name.** If the post is still true, it's too generic.
+- **Check the facts.** Prices, hours and policies should match what you'd say on the phone.
+- **Look at the photos.** Would a customer recognize the place, the people or the product when they walk in?
+
+If you'd rather have someone else look, the [Slop Check](/slop-check) is free.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# Why do our review replies sound robotic, and how do we fix them?
+
+Source: https://declank.ai/answers/why-review-replies-sound-robotic
+
+> They sound robotic because one reply gets written once and pasted under every review. To fix it, mention one real detail the customer gave, thank them like a person, keep it short and have someone on the team send it. A template can set the structure, but the words should change every time.
+
+Customers read your replies to other people's reviews to decide what you'll be like when something goes wrong. A reply that ignores what the reviewer said tells them nobody's really listening.
+
+## What it looks like
+
+**Before:** "Thank you for your feedback! We appreciate your business and look forward to serving you again."
+
+**After:** "Glad the brakes are quiet again, Dana. Thanks for waiting while we got the part in."
+
+The first could go under any review at any business. The second could only go under one.
+
+## A simple three-part pattern
+
+1. **Name the detail.** Pull one specific thing from the review, like the dish, the technician or the problem that got fixed.
+2. **Thank them like a person.** Use their first name if they gave it, in a sentence you'd actually say.
+3. **Stop.** Two or three sentences is plenty. No slogans and no "we strive for excellence."
+
+## When the review is bad
+
+- Reply within a day or two, while it still matters to the customer.
+- Acknowledge what went wrong in plain words, without arguing about the details in public.
+- Offer a way to fix it offline, with a name and a phone number or email.
+- Never let an automation post a reply to an upset customer on its own.
+
+## Can AI help write them?
+
+Yes, if it has something to work with. Give your assistant a short voice guide, a few replies you're proud of and the facts it can't change, like your policies, hours and who to contact. Then let it draft and have a person read every reply before it goes up. That's usually faster than writing from scratch, and it still sounds like you.
+
+Setting this up is a common [Quick Repair](/quick-repair): a review-reply kit your team can use for good reviews and bad ones.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# How much does AI help cost for a small business?
+
+Source: https://declank.ai/answers/ai-help-cost
+
+> With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a Quick Repair from $150. We don't do retainers or monthly plans.
+
+## Our prices
+
+| Service | What it is | Starting price |
+| --- | --- | --- |
+| [Slop Check](/slop-check) | Review of what customers see | Free |
+| [AI Checkup](/ai-checkup) | Review of how the business works | Free |
+| [Quick Repair](/quick-repair) | One task fixed in a 90-minute session | From $150 |
+| [Tune-Up](/workflow-repair) | Return visit to refresh a setup | $150–$300 |
+| [AI Game Plan](/workflow-repair) | Ranked plan and scope for the first build | From $350 |
+| [Owner Coaching](/ai-training) | Three one-on-one sessions | From $450 |
+| [Team Workshop](/ai-training) | Two hours, up to ten staff | From $500 |
+| [Voice Reset](/content-repair) | Voice guide and templates | From $750 |
+| [Workflow Repair](/workflow-repair) | Automations for replies, inquiries and follow-ups | From $1,000 |
+| [Ghost in the Machine](/content-repair) | Full-site copy repair, up to ten pages | From $1,500 |
+| [Robot Rehab](/ai-training) | Public workshop seat | From $49 |
+
+## What changes the price
+
+- How many tools are involved, and whether they already talk to each other
+- How many messages, pages or workflows are in scope
+- How much of your team needs to learn the new setup
+
+You'll know the scope and the price before you decide. If something new comes up partway through, it gets its own quote rather than a surprise on the invoice.
+
+## How payment works
+
+Quick Repairs and Tune-Ups are paid in full on the day. Everything else is 50% up front and 50% on delivery. Your Quick Repair fee counts toward a bigger job booked within 30 days.
+
+## Other costs to plan for
+
+The main one is the AI tools themselves. We recommend a paid plan for anyone using AI seriously at work, usually billed monthly per person. We work in tools you already have wherever we can, so most jobs don't need new software.
+
+## Why no monthly plan?
+
+Because the goal is for your team to run it without us. We build it, teach your team and hand over the keys. If something needs refreshing later, you book a Tune-Up.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# How does a local business get recommended by ChatGPT and Google's AI?
+
+Source: https://declank.ai/answers/get-recommended-by-chatgpt
+
+> AI assistants lean on what the web says about you as much as on your own site. That means a complete Google Business Profile, reviews that mention specifics, matching listings everywhere and clear pages that say what you do, what it costs and where. Nobody can guarantee a spot, but you can check where you stand in ten minutes.
+
+More customers now ask ChatGPT or Google's AI "Who's a good plumber near me?" instead of scrolling a map. The answer usually names only a handful of businesses, so being one of them matters.
+
+## What the research shows
+
+- Showing up on Google Maps doesn't mean AI will name you. In a 2026 study by Local Falcon, about two in three businesses in Google Maps' top 20 results weren't recommended by any of the four AI tools tested, and small independent businesses were left out more often than chains. ([Local Falcon](https://www.localfalcon.com/research/the-state-of-local-ai-search-report))
+- Different assistants read different places. The same study found ChatGPT mostly listed directories as sources, while Gemini and Google's AI Overviews mostly cited businesses' own websites. You need both.
+- Answers change from one ask to the next. BrightLocal found that repeat searches returned only about a fifth to a third of the same businesses, so one check is a snapshot, not a ranking. ([BrightLocal](https://www.brightlocal.com/research/local-ai-visibility-study/))
+
+## A checklist for a small business
+
+1. **Google Business Profile, filled in completely:** categories, services, hours, photos and a description in plain words.
+2. **The same name, address, phone and hours everywhere:** Google, Yelp, Facebook, BBB, Nextdoor and any industry directories.
+3. **Reviews that mention specifics.** Ask happy customers to say what you did and where, like "fixed our AC in Oro Valley the same day."
+4. **A page for each main service,** with what it is, who it's for, a starting price and the area you serve.
+5. **Plain answers to the questions customers ask,** on your own site, in your own words.
+6. **Let AI read your site.** Some sites block AI crawlers without realizing it. Check your site's robots.txt file, or ask whoever built your site.
+7. **Get mentioned around town:** local press, chamber listings, event pages and partner businesses.
+
+## How to check where you stand
+
+Ask ChatGPT, Google's AI Mode and Claude three questions a real customer would ask, like "Who's a good [your trade] in Tucson?" Note whether you're named, who is named instead and which sources each assistant shows. Repeat in a month.
+
+That's the "Gets recommended" reading in our free [Slop Check](/slop-check), and fixing what it finds, like a profile or listings cleanup, is a common [Quick Repair](/quick-repair).
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+
+
+# Frequently asked questions
+
+Source: https://declank.ai/faq
+
+> The questions we hear most, answered plainly. If yours isn't here, ask us directly.
+
+## About us
+
+### What does Replicant Repair do?
+
+We're an AI repair shop and trainer for small businesses. We clean up the low-effort "slop" customers can feel, like robotic messages, generic posts and automations that quietly broke, then help your team use AI with purpose. Every job is one-off and fixed-price.
+
+### Who's behind it?
+
+Jason. He has spent his career helping businesses put new software to work: leading implementations, connecting tools and training the people who use them. He isn't a programmer, which is part of the point. If a non-coder can make AI work, so can your business. You work with him directly from the first conversation through handoff.
+
+### Where are you based, and which areas do you serve?
+
+Tucson, Arizona. We work in person in Tucson, Oro Valley, Marana, Sahuarita, Vail and the Catalina Foothills, and with businesses anywhere remotely.
+
+### Why "declank"?
+
+"Clanker" is slang for a robot. We take the robot out of your writing and your workflows. A repair shop seemed less depressing than another consultancy acronym.
+
+## Getting started
+
+### What's the difference between the Slop Check and the AI Checkup?
+
+The [Slop Check](/slop-check) looks at what customers see, like posts, review replies, your website and photos. The [AI Checkup](/ai-checkup) looks at how the business works, like tools, team habits and repetitive tasks. Both are free and both end with one observation, a suggested fix and a price. Not sure which you need? Pick "Not sure yet" on the form.
+
+### How quickly will I hear back?
+
+Within two business days.
+
+### What kinds of businesses do you work with?
+
+Any small business with repetitive work, or customer messages that don't sound like you. That includes offices, home services and trades, appointment businesses, restaurants, cafés and shops.
+
+### We're not on social media. Can you still help?
+
+Yes. A lot of the work is behind the counter, like answering inquiries, following up on quotes and keeping notes and schedules straight. Choose "How we work" on the free check.
+
+## Prices and payment
+
+### How much does it cost?
+
+The checks are free. Paid work starts with a Quick Repair from $150, and larger projects run from a few hundred to a few thousand dollars. See [what AI help costs](/answers/ai-help-cost) for the full list.
+
+### How do I pay?
+
+Quick Repairs and Tune-Ups are paid in full on the day. Everything else is 50% up front and 50% on delivery.
+
+### Do you offer monthly plans or retainers?
+
+No. Every job is a one-off, fixed-price project. The goal is for your team to run things without us. If something needs refreshing later, you can book a Tune-Up.
+
+## How we work
+
+### Do we need to buy new software?
+
+Usually not. We work in the tools you already use wherever we can. We do recommend a paid AI plan for anyone using AI seriously at work.
+
+### Do you build chatbots?
+
+Not ones that answer your customers with nobody checking. We set up assistants your team uses to draft replies in your voice, and a person sends them. That's how you avoid a bot confidently inventing your prices.
+
+### What happens to our customer data?
+
+Customer details stay in your own accounts. Anything we build runs in your tools, with us added as a user. We don't paste customer data into AI tools, and financial, legal and health records stay out of every AI tool.
+
+### What if something breaks after you're done?
+
+Every build comes with a one-page sheet called "how this works and how to turn it off," and 30 days in which we fix issues with the agreed work. New workflows or changes in scope get a separate quote.
+
+### Do you write all our posts every month?
+
+No. We fix what's there and help your team keep it good. This isn't a monthly content mill.
+
+## About AI slop
+
+### Is all AI content slop?
+
+No. We use AI ourselves. The problem is generic, inaccurate or unreviewed work reaching your customers.
+
+### Can you tell if something was written by AI?
+
+We don't promise to identify who or what wrote it. We look at how it reads, which is whether it's accurate, specific, useful and recognizably your business.
+
+## What we don't do
+
+### Is there anything you don't take on?
+
+Yes. We don't do monthly content or retainers, custom software, websites that need heavy custom features, or work involving patient records, client financial or legal records, or payment data. We also don't offer Spanish-language or bilingual work at this time. If that's what you need, we're happy to point you to someone who does.
+
+---
+Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

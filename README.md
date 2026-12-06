@@ -19,12 +19,23 @@ Open http://127.0.0.1:4173.
 - `public/app.js`: pixel scene, sign behavior, copy diagnostic and page interactions
 - `public/assets/`: images, gameplay captures, the wordmark font and `share.png` (the link-preview image)
 - `public/favicon.svg`: browser tab icon
-- `public/robots.txt`, `public/sitemap.xml`: crawler access and the page list for search engines
-- `public/llms.txt`: plain-text summary of the business for AI assistants. Update it whenever offers or prices on the page change
+- `public/robots.txt`: lets search engines and AI assistants crawl the site
+- `public/pages.css`, `public/pages.js`: styles and the mobile menu for the inner pages
 - Structured business data (schema.org JSON-LD) lives in the `<head>` of `public/index.html`; keep its prices in step with the page
 - `vercel.json`: static deployment configuration, with `public` as the output directory
 
 There is no package installation or build step. Import this repository into Vercel using the Other preset. Git integration can deploy changes from the production branch and create previews for other branches.
+
+## Inner pages, sitemap and AI files (generated)
+
+The service pages (`/slop-check`, `/quick-repair` …), the answers (`/answers/...`), the FAQ, `sitemap.xml`, `llms.txt`, `llms-full.txt` and a `.md` copy of every inner page are generated from markdown in `site-src/`:
+
+- `site-src/pages/*.md`: one file per page. The block between the `---` lines holds the title, description, prices for search engines and related links; the rest is the page.
+- `site-src/llms-intro.md`: the top of `llms.txt`, including the price list.
+
+After editing, run `python3 site-src/build.py` (needs the `markdown` and `pyyaml` Python packages) and commit the files it writes in `public/`. Don't edit the generated `.html` or `.md` files in `public/` directly; the next build overwrites them. The homepage is still hand-written.
+
+Prices live in four places: the homepage, its structured data, `site-src/llms-intro.md` and the service pages in `site-src/pages/`. Change them together.
 
 ## Preview status
 

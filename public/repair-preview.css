@@ -32,3 +32,9 @@
   .slop-reading { grid-template-columns: 1fr; gap: 1rem; }
   .signals .location { display: inline; }
 }
+
+/* Links into the detail pages */
+.service-title a,.plan h3 a{border-bottom:1px dotted #5d6b78}
+.service-title a:hover,.plan h3 a:hover{color:var(--cyan);border-bottom-color:var(--cyan)}
+.hero .check-subtitle .text-link{color:inherit;border-bottom-color:#c3cad466}
+.faq-more{margin:24px 0 0;font-size:16px}

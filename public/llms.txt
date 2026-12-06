@@ -2,39 +2,58 @@
 
 > Replicant Repair is a one-person AI repair shop and trainer for small businesses in Tucson, Arizona. We clean up the low-effort "slop" customers can feel (robotic messages, generic posts, template websites, automations that quietly broke), then coach the business to use AI with purpose. Every job is a one-off, fixed-price project. No retainers or monthly plans.
 
-Run by Jason, who comes from business operations and software implementation, not programming. Based in Tucson; also works with businesses remotely.
+Run by Jason, who comes from business operations and software implementation, not programming. Serves Tucson, Oro Valley, Marana, Sahuarita, Vail and the Catalina Foothills in person, and businesses anywhere remotely. "Declank" is the name of the method and the website; Replicant Repair is the company.
 
 ## How to start
 
 - [Free check intake form](https://declank.ai/#slop-check): pick a Slop Check (what customers see) or an AI Checkup (how the business works). Reply within two business days with one observation, a suggested fix and a price.
 - Email: jason@declank.ai
 
-## Free checks
+## Prices at a glance
 
-- Slop Check: a review of what customers see, such as social posts, review replies, website copy and photos.
-- AI Checkup: a review of how the business runs, such as tools, team habits and repetitive tasks.
+- Slop Check and AI Checkup: free
+- Quick Repair: from $150 (one 90-minute session, paid on the day)
+- AI Game Plan: from $350
+- Owner Coaching: from $450 (three sessions)
+- Team Workshop: from $500 (two hours, up to ten staff)
+- Voice Reset: from $750
+- Workflow Repair: from $1,000
+- Ghost in the Machine (full-site copy repair): from $1,500
+- Tune-Up: $150–$300 per visit
+- Robot Rehab public workshops: from $49 per seat
 
-## Paid services (starting prices)
-
-- Quick Repair, from $150: one 90-minute session. Bring one reply your team keeps retyping; we rewrite it with you, set it up in a tool you already use and walk one staff member through it.
-- Voice Reset, from $750: a voice guide, content themes and reusable templates for posts, emails and review replies.
-- Ghost in the Machine, from $1,500: full-site copy repair for up to ten pages.
-- Workflow Repair, from $1,000: review-reply drafts, inquiry handling and follow-up workflows in tools the business already uses, with a person approving where it matters.
-- AI Game Plan, from $350: map current steps, rank the opportunities and get a written plan and scope for the first build.
-- Tune-Up, $150–$300 per visit: a return visit when a tool changes or a template needs refreshing.
-- Team Workshop, from $500: two hours for up to ten staff, built around their own recurring tasks.
-- Owner Coaching, from $450: three one-on-one sessions.
-- Robot Rehab public workshops, from $49 per seat.
-
-Every build ends with a handover the business keeps, plus a 30-day window to fix issues with the agreed repair.
-
-## Good fit
-
-Any small business with repetitive work or customer messages that sound robotic: offices (insurance, real estate, bookkeeping, property management, law), home services and trades, appointment businesses, restaurants and shops.
+Larger projects are 50% up front and 50% on delivery. Every build ends with a handover the business keeps and a 30-day window to fix issues with the agreed repair.
 
 ## Not offered
 
 - Monthly content, retainers or memberships
 - Custom software, or websites that need heavy or custom functionality
+- Chatbots that answer customers with no person reviewing
 - Work involving patient records, client financial or legal records, or payment data
 - Spanish-language or bilingual work
+
+## Services
+
+- [Slop Check](https://declank.ai/slop-check.md): A free review of what customers see online: posts, review replies, website and photos. One observation, one fix and a price within two business days.
+- [AI Checkup](https://declank.ai/ai-checkup.md): A free, casual conversation about how your business runs and where AI could take repetitive work off your desk. One observation, one fix and a price.
+- [Quick Repair](https://declank.ai/quick-repair.md): One 90-minute session from $150. We rewrite one reply your team keeps retyping, set it up in a tool you already use and train one person to send it.
+- [Content repair](https://declank.ai/content-repair.md): Posts, emails, review replies and website copy that sound like your business again. Voice Reset from $750; full-site copy repair from $1,500. Fixed prices.
+- [Automations](https://declank.ai/workflow-repair.md): AI automations for review replies, inquiries and follow-ups in tools you already use, with a person approving what matters. From $1,000. Planning from $350.
+- [AI training](https://declank.ai/ai-training.md): Hands-on AI training built around your team's real tasks. Team Workshop from $500, Owner Coaching from $450, public Robot Rehab workshops from $49 a seat.
+
+## Answers to common questions
+
+- [How small businesses use AI](https://declank.ai/answers/how-small-businesses-use-ai.md): Start with one task you repeat every week. AI helps most with customer messages, repetitive office work and team habits. Examples, and where not to use it.
+- [What is AI slop?](https://declank.ai/answers/what-is-ai-slop.md): AI slop is low-effort content customers can feel: generic captions, copy-paste review replies, fake-looking photos. Six signs and the fix for each.
+- [Robotic review replies](https://declank.ai/answers/why-review-replies-sound-robotic.md): Review replies sound robotic when one template gets pasted everywhere. Name a real detail, keep it short and have a person send it. Examples inside.
+- [What AI help costs](https://declank.ai/answers/ai-help-cost.md): From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a Quick Repair from $150.
+- [Getting recommended by AI](https://declank.ai/answers/get-recommended-by-chatgpt.md): AI assistants pick local businesses using Google profiles, reviews, directory listings and clear service pages. A checklist and a 10-minute self-test.
+
+## FAQ
+
+- [FAQ](https://declank.ai/faq.md): Answers about Replicant Repair, including what we do, where we work, prices and payment, customer data, chatbots, and what happens after a job is done.
+
+## Optional
+
+- [Everything on this site in one file](https://declank.ai/llms-full.txt)
+- [Homepage](https://declank.ai/)
