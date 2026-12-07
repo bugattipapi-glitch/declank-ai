@@ -3,6 +3,7 @@ order: 6
 type: service
 title: AI Training for Tucson Teams and Owners | Replicant Repair
 description: Hands-on AI training built around your team's real tasks. Team Workshop from $500, Owner Coaching from $450, public Robot Rehab workshops from $49 a seat.
+form_label: AI Training
 short: AI training
 eyebrow: BAY 03 · TRAINING · HUMANS FIRST
 h1: Help your team get comfortable with AI

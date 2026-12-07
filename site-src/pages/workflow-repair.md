@@ -3,6 +3,7 @@ order: 5
 type: service
 title: AI Automation for Tucson Small Businesses | Workflow Repair
 description: AI automations for review replies, inquiries and follow-ups in tools you already use, with a person approving what matters. From $1,000. Planning from $350.
+form_label: Workflow Repair
 short: Automations
 eyebrow: BAY 02 · AUTOMATIONS & AGENTS
 h1: Put AI to work where it helps

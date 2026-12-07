@@ -214,8 +214,8 @@ if(mobile){
   const top=plantedTop+(restTop-plantedTop)*scrollT;
   neonSign.style.top=Math.round(top)+'px';
   neonSign.style.bottom='auto';
-  const fadeT=Math.max(0,Math.min(1,(window.scrollY-140)/260));
-  neonSign.style.opacity=(0.92-fadeT*(0.92-0.2)).toFixed(3);
+  // Same dim level from the first screen on, so it never competes with the headline.
+  neonSign.style.opacity='0.2';
 }
 }
 function layout(){c.height=mobileScene.matches?500:432;ctx.imageSmoothingEnabled=false;layoutScene();updatePersistentNeon();scene();}

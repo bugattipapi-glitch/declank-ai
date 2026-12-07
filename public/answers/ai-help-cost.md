@@ -2,7 +2,7 @@
 
 Source: https://declank.ai/answers/ai-help-cost
 
-> With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a Quick Repair from $150. We don't do retainers or monthly plans.
+> With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a $150 Quick Repair. We don't do retainers or monthly plans.
 
 ## Our prices
 
@@ -10,7 +10,7 @@ Source: https://declank.ai/answers/ai-help-cost
 | --- | --- | --- |
 | [Slop Check](/slop-check) | Review of what customers see | Free |
 | [AI Checkup](/ai-checkup) | Review of how the business works | Free |
-| [Quick Repair](/quick-repair) | One task fixed in a 90-minute session | From $150 |
+| [Quick Repair](/quick-repair) | One task fixed in a 90-minute session | $150 |
 | [Tune-Up](/workflow-repair) | Return visit to refresh a setup | $150–$300 |
 | [AI Game Plan](/workflow-repair) | Ranked plan and scope for the first build | From $350 |
 | [Owner Coaching](/ai-training) | Three one-on-one sessions | From $450 |

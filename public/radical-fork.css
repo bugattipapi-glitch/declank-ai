@@ -25,9 +25,9 @@ h1, h2, h3, .rate-price, .diag-code {
 }
 
 /* Neon cactus starts planted on the hero street in front of the mountains (never above the cartoon),
-   then shifts smoothly downward & fades to its subtle background opacity as you scroll past the hero. */
+   then shifts smoothly downward as you scroll. On desktop it stays at its dim background level throughout. */
 .tucson-neon {
-  opacity: 0.92;
+  opacity: 0.2;
   will-change: top, opacity;
 }
 
@@ -745,4 +745,19 @@ h1, h2, h3, .rate-price, .diag-code {
   .rate-board {
     padding: 22px 18px;
   }
+}
+
+/* Founding-client offer under the three starter cards */
+.founding-note {
+  margin: 22px 0 22px;
+  padding: 14px 18px;
+  border: 1px dashed #4a5a6c;
+  background: #101824;
+  font-size: 15px;
+  color: #d9d7d1;
+}
+.founding-note .mono {
+  color: var(--orange);
+  font-size: 18px;
+  margin-right: 8px;
 }

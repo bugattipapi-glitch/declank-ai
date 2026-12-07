@@ -49,7 +49,7 @@ Yes. A lot of the work is behind the counter, like answering inquiries, followin
 
 ### How much does it cost?
 
-The checks are free. Paid work starts with a Quick Repair from $150, and larger projects run from a few hundred to a few thousand dollars. See [what AI help costs](/answers/ai-help-cost) for the full list.
+The checks are free. Paid work starts with a $150 Quick Repair, and larger projects run from a few hundred to a few thousand dollars. See [what AI help costs](/answers/ai-help-cost) for the full list.
 
 ### How do I pay?
 

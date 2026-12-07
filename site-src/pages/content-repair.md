@@ -3,6 +3,7 @@ order: 4
 type: service
 title: "AI Content Cleanup for Tucson Businesses | Replicant Repair"
 description: Posts, emails, review replies and website copy that sound like your business again. Voice Reset from $750; full-site copy repair from $1,500. Fixed prices.
+form_label: Content Repair
 short: Content repair
 eyebrow: BAY 01 · CONTENT · DE-SLOP
 h1: Get your voice back

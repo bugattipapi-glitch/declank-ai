@@ -221,7 +221,7 @@ def render(p, by_slug):
 <form class="inline-ad-form" action="https://formsubmit.co/jason@declank.ai" method="post">
 <input type="hidden" name="_subject" value="Inquiry from declank.ai/{e(p['slug'])}">
 <input type="hidden" name="_template" value="table">
-<input type="hidden" name="page" value="{e(p['short'])}">
+<input type="hidden" name="page" value="{e(p.get('form_label', p['short']))}">
 <div class="field"><label for="pf-name">Your name</label><input id="pf-name" name="name" required autocomplete="name" placeholder="First and last"></div>
 <div class="field"><label for="pf-email">Work email</label><input id="pf-email" name="email" type="email" required autocomplete="email" placeholder="you@yourbusiness.com"></div>
 <div class="field"><label for="pf-note">What task or team question should we look at?</label><textarea id="pf-note" name="note" rows="3" required placeholder="A couple sentences or a link is plenty."></textarea></div>
