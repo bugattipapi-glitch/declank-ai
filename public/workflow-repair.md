@@ -1,6 +1,6 @@
 # Put AI to work where it helps
 
-Source: https://declank.ai/workflow-repair
+Source: https://www.declank.ai/workflow-repair
 
 > We connect the steps between an inquiry and a reply using tools your team already opens every day, and a person stays in charge of anything that matters.
 
@@ -41,4 +41,4 @@ Every build ends with a one-page sheet called "how this works and how to turn it
 We don't build custom software, and we don't build chatbots that answer your customers with nobody checking. We set up assistants your team uses to draft, so the person sending stays in control.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

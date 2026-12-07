@@ -6,7 +6,7 @@ Run by Jason, who comes from business operations and software implementation, no
 
 ## How to start
 
-- [Free AI Checkup intake form](https://declank.ai/#slop-check): describe one repetitive task, team question or customer message that feels off. Pick an AI Checkup (how the business works), team training, or a Slop Check (what customers see). Reply within two business days with one observation, a suggested fix and a price.
+- [Free AI Checkup intake form](https://www.declank.ai/#slop-check): describe one repetitive task, team question or customer message that feels off. Pick an AI Checkup (how the business works), team training, or a Slop Check (what customers see). Reply within two business days with one observation, a suggested fix and a price.
 - Email: jason@declank.ai
 
 ## Prices at a glance
@@ -38,26 +38,26 @@ Larger projects are 50% up front and 50% on delivery. Every build ends with a ha
 
 ## Services
 
-- [Slop Check](https://declank.ai/slop-check.md): A free review of what customers see online: posts, review replies, website and photos. One observation, one fix and a price within two business days.
-- [AI Checkup](https://declank.ai/ai-checkup.md): A free, casual conversation about how your business runs and where AI could take repetitive work off your desk. One observation, one fix and a price.
-- [Quick Repair](https://declank.ai/quick-repair.md): One 90-minute session from $150. We rewrite one reply your team keeps retyping, set it up in a tool you already use and train one person to send it.
-- [Content repair](https://declank.ai/content-repair.md): Posts, emails, review replies and website copy that sound like your business again. Voice Reset from $750; full-site copy repair from $1,500. Fixed prices.
-- [Automations](https://declank.ai/workflow-repair.md): AI automations for review replies, inquiries and follow-ups in tools you already use, with a person approving what matters. From $1,000. Planning from $350.
-- [AI training](https://declank.ai/ai-training.md): Hands-on AI training built around your team's real tasks. Team Workshop from $500, Owner Coaching from $450, public Robot Rehab workshops from $49 a seat.
+- [Slop Check](https://www.declank.ai/slop-check.md): A free review of what customers see online: posts, review replies, website and photos. One observation, one fix and a price within two business days.
+- [AI Checkup](https://www.declank.ai/ai-checkup.md): A free, casual conversation about how your business runs and where AI could take repetitive work off your desk. One observation, one fix and a price.
+- [Quick Repair](https://www.declank.ai/quick-repair.md): One 90-minute session from $150. We rewrite one reply your team keeps retyping, set it up in a tool you already use and train one person to send it.
+- [Content repair](https://www.declank.ai/content-repair.md): Posts, emails, review replies and website copy that sound like your business again. Voice Reset from $750; full-site copy repair from $1,500. Fixed prices.
+- [Automations](https://www.declank.ai/workflow-repair.md): AI automations for review replies, inquiries and follow-ups in tools you already use, with a person approving what matters. From $1,000. Planning from $350.
+- [AI training](https://www.declank.ai/ai-training.md): Hands-on AI training built around your team's real tasks. Team Workshop from $500, Owner Coaching from $450, public Robot Rehab workshops from $49 a seat.
 
 ## Answers to common questions
 
-- [How small businesses use AI](https://declank.ai/answers/how-small-businesses-use-ai.md): Start with one task you repeat every week. AI helps most with customer messages, repetitive office work and team habits. Examples, and where not to use it.
-- [What is AI slop?](https://declank.ai/answers/what-is-ai-slop.md): AI slop is low-effort content customers can feel: generic captions, copy-paste review replies, fake-looking photos. Six signs and the fix for each.
-- [Robotic review replies](https://declank.ai/answers/why-review-replies-sound-robotic.md): Review replies sound robotic when one template gets pasted everywhere. Name a real detail, keep it short and have a person send it. Examples inside.
-- [What AI help costs](https://declank.ai/answers/ai-help-cost.md): From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a Quick Repair from $150.
-- [Getting recommended by AI](https://declank.ai/answers/get-recommended-by-chatgpt.md): AI assistants pick local businesses using Google profiles, reviews, directory listings and clear service pages. A checklist and a 10-minute self-test.
+- [How small businesses use AI](https://www.declank.ai/answers/how-small-businesses-use-ai.md): Start with one task you repeat every week. AI helps most with customer messages, repetitive office work and team habits. Examples, and where not to use it.
+- [What is AI slop?](https://www.declank.ai/answers/what-is-ai-slop.md): AI slop is low-effort content customers can feel: generic captions, copy-paste review replies, fake-looking photos. Six signs and the fix for each.
+- [Robotic review replies](https://www.declank.ai/answers/why-review-replies-sound-robotic.md): Review replies sound robotic when one template gets pasted everywhere. Name a real detail, keep it short and have a person send it. Examples inside.
+- [What AI help costs](https://www.declank.ai/answers/ai-help-cost.md): From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a Quick Repair from $150.
+- [Getting recommended by AI](https://www.declank.ai/answers/get-recommended-by-chatgpt.md): AI assistants pick local businesses using Google profiles, reviews, directory listings and clear service pages. A checklist and a 10-minute self-test.
 
 ## FAQ
 
-- [FAQ](https://declank.ai/faq.md): Answers about Replicant Repair, including what we do, where we work, prices and payment, customer data, chatbots, and what happens after a job is done.
+- [FAQ](https://www.declank.ai/faq.md): Answers about Replicant Repair, including what we do, where we work, prices and payment, customer data, chatbots, and what happens after a job is done.
 
 ## Optional
 
-- [Everything on this site in one file](https://declank.ai/llms-full.txt)
-- [Homepage](https://declank.ai/)
+- [Everything on this site in one file](https://www.declank.ai/llms-full.txt)
+- [Homepage](https://www.declank.ai/)

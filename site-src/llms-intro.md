@@ -6,7 +6,7 @@ Run by Jason, who comes from business operations and software implementation, no
 
 ## How to start
 
-- [Free AI Checkup intake form](https://declank.ai/#slop-check): describe one repetitive task, team question or customer message that feels off. Pick an AI Checkup (how the business works), team training, or a Slop Check (what customers see). Reply within two business days with one observation, a suggested fix and a price.
+- [Free AI Checkup intake form](https://www.declank.ai/#slop-check): describe one repetitive task, team question or customer message that feels off. Pick an AI Checkup (how the business works), team training, or a Slop Check (what customers see). Reply within two business days with one observation, a suggested fix and a price.
 - Email: jason@declank.ai
 
 ## Prices at a glance

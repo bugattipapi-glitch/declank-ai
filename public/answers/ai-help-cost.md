@@ -1,6 +1,6 @@
 # How much does AI help cost for a small business?
 
-Source: https://declank.ai/answers/ai-help-cost
+Source: https://www.declank.ai/answers/ai-help-cost
 
 > With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a Quick Repair from $150. We don't do retainers or monthly plans.
 
@@ -41,4 +41,4 @@ The main one is the AI tools themselves. We recommend a paid plan for anyone usi
 Because the goal is for your team to run it without us. We build it, teach your team and hand over the keys. If something needs refreshing later, you book a Tune-Up.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

@@ -1,6 +1,6 @@
 # Why do our review replies sound robotic, and how do we fix them?
 
-Source: https://declank.ai/answers/why-review-replies-sound-robotic
+Source: https://www.declank.ai/answers/why-review-replies-sound-robotic
 
 > They sound robotic because one reply gets written once and pasted under every review. To fix it, mention one real detail the customer gave, thank them like a person, keep it short and have someone on the team send it. A template can set the structure, but the words should change every time.
 
@@ -34,4 +34,4 @@ Yes, if it has something to work with. Give your assistant a short voice guide, 
 Setting this up is a common [Quick Repair](/quick-repair): a review-reply kit your team can use for good reviews and bad ones.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

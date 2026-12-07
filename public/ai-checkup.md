@@ -1,6 +1,6 @@
 # The AI Checkup
 
-Source: https://declank.ai/ai-checkup
+Source: https://www.declank.ai/ai-checkup
 
 > A free, casual conversation about how your business runs and where AI could take work off your desk.
 
@@ -41,4 +41,4 @@ You get one observation, one suggested fix and one price. Common next steps are 
 We don't need customer data for a Checkup. When we do build something, customer details stay in your own accounts and we don't paste them into AI tools. Financial, legal and health records stay out of every AI tool.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

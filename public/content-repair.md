@@ -1,6 +1,6 @@
 # Get your voice back
 
-Source: https://declank.ai/content-repair
+Source: https://www.declank.ai/content-repair
 
 > When your posts, emails and review replies could belong to any business in town, customers notice. We make them sound like the people behind yours.
 
@@ -38,4 +38,4 @@ The second one is specific, local and sounds like a person. That's the whole job
 We don't write your posts every month. We fix what's there, give your team the guide and templates, and get out of the way. If something needs a refresh later, a [Tune-Up](/workflow-repair) covers it.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

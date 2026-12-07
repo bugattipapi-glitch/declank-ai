@@ -1,6 +1,6 @@
 # What is AI slop, and how do you spot it on a business's page?
 
-Source: https://declank.ai/answers/what-is-ai-slop
+Source: https://www.declank.ai/answers/what-is-ai-slop
 
 > AI slop is low-effort content that customers can feel, like captions that could belong to anyone, the same reply under every review, or photos that don't match what's sold. It isn't always made by AI. The fix is the same either way, which is specific, accurate words and real photos.
 
@@ -33,4 +33,4 @@ No. We use AI every day. The problem is generic, inaccurate or unreviewed work r
 If you'd rather have someone else look, the [Slop Check](/slop-check) is free.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

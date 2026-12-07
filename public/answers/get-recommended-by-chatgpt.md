@@ -1,6 +1,6 @@
 # How does a local business get recommended by ChatGPT and Google's AI?
 
-Source: https://declank.ai/answers/get-recommended-by-chatgpt
+Source: https://www.declank.ai/answers/get-recommended-by-chatgpt
 
 > AI assistants lean on what the web says about you as much as on your own site. That means a complete Google Business Profile, reviews that mention specifics, matching listings everywhere and clear pages that say what you do, what it costs and where. Nobody can guarantee a spot, but you can check where you stand in ten minutes.
 
@@ -29,4 +29,4 @@ Ask ChatGPT, Google's AI Mode and Claude three questions a real customer would a
 That's the "Gets recommended" reading in our free [Slop Check](/slop-check), and fixing what it finds, like a profile or listings cleanup, is a common [Quick Repair](/quick-repair).
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

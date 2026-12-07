@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-Source: https://declank.ai/faq
+Source: https://www.declank.ai/faq
 
 > The questions we hear most, answered plainly. If yours isn't here, ask us directly.
 
@@ -93,4 +93,4 @@ We don't promise to identify who or what wrote it. We look at how it reads, whic
 Yes. We don't do monthly content or retainers, custom software, websites that need heavy custom features, or work involving patient records, client financial or legal records, or payment data. We also don't offer Spanish-language or bilingual work at this time. If that's what you need, we're happy to point you to someone who does.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

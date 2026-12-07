@@ -1,6 +1,6 @@
 # The Slop Check
 
-Source: https://declank.ai/slop-check
+Source: https://www.declank.ai/slop-check
 
 > A free look at what your customers see online, with one fix you can use whether or not you hire us.
 
@@ -42,4 +42,4 @@ Restaurants, cafés, shops, offices and service businesses in Tucson, Oro Valley
 If the problem is behind the counter, like inquiries nobody answers, details retyped between tools or an AI subscription nobody uses, the [AI Checkup](/ai-checkup) is the better fit. You can also pick "Not sure yet" on the form and we'll choose.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

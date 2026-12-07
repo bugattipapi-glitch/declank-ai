@@ -1,59 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://declank.ai/</loc>
+    <loc>https://www.declank.ai/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/slop-check</loc>
+    <loc>https://www.declank.ai/slop-check</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.declank.ai/ai-checkup</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.declank.ai/quick-repair</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/ai-checkup</loc>
+    <loc>https://www.declank.ai/content-repair</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/quick-repair</loc>
+    <loc>https://www.declank.ai/workflow-repair</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/content-repair</loc>
+    <loc>https://www.declank.ai/ai-training</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/workflow-repair</loc>
+    <loc>https://www.declank.ai/answers/how-small-businesses-use-ai</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.declank.ai/answers/what-is-ai-slop</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.declank.ai/answers/why-review-replies-sound-robotic</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.declank.ai/answers/ai-help-cost</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/ai-training</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://www.declank.ai/answers/get-recommended-by-chatgpt</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/answers/how-small-businesses-use-ai</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://www.declank.ai/answers</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://declank.ai/answers/what-is-ai-slop</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://declank.ai/answers/why-review-replies-sound-robotic</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://declank.ai/answers/ai-help-cost</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://declank.ai/answers/get-recommended-by-chatgpt</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://declank.ai/answers</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://declank.ai/faq</loc>
+    <loc>https://www.declank.ai/faq</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

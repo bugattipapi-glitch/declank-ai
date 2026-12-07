@@ -1,6 +1,6 @@
 # How can a small business in Tucson actually use AI?
 
-Source: https://declank.ai/answers/how-small-businesses-use-ai
+Source: https://www.declank.ai/answers/how-small-businesses-use-ai
 
 > Start with one task your team repeats every week. For most small businesses, AI helps most in three places, which are customer messages, repetitive office work and getting the team working the same way. Keep a person in charge of anything involving money, health, legal matters or an upset customer.
 
@@ -39,4 +39,4 @@ AI plugs into almost any business. Whether you run a dry cleaner, a dental offic
 If you'd like help picking the first task, the [AI Checkup](/ai-checkup) is free.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

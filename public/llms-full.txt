@@ -6,7 +6,7 @@ Run by Jason, who comes from business operations and software implementation, no
 
 ## How to start
 
-- [Free AI Checkup intake form](https://declank.ai/#slop-check): describe one repetitive task, team question or customer message that feels off. Pick an AI Checkup (how the business works), team training, or a Slop Check (what customers see). Reply within two business days with one observation, a suggested fix and a price.
+- [Free AI Checkup intake form](https://www.declank.ai/#slop-check): describe one repetitive task, team question or customer message that feels off. Pick an AI Checkup (how the business works), team training, or a Slop Check (what customers see). Reply within two business days with one observation, a suggested fix and a price.
 - Email: jason@declank.ai
 
 ## Prices at a glance
@@ -40,7 +40,7 @@ Larger projects are 50% up front and 50% on delivery. Every build ends with a ha
 
 # The Slop Check
 
-Source: https://declank.ai/slop-check
+Source: https://www.declank.ai/slop-check
 
 > A free look at what your customers see online, with one fix you can use whether or not you hire us.
 
@@ -82,12 +82,12 @@ Restaurants, cafés, shops, offices and service businesses in Tucson, Oro Valley
 If the problem is behind the counter, like inquiries nobody answers, details retyped between tools or an AI subscription nobody uses, the [AI Checkup](/ai-checkup) is the better fit. You can also pick "Not sure yet" on the form and we'll choose.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # The AI Checkup
 
-Source: https://declank.ai/ai-checkup
+Source: https://www.declank.ai/ai-checkup
 
 > A free, casual conversation about how your business runs and where AI could take work off your desk.
 
@@ -128,12 +128,12 @@ You get one observation, one suggested fix and one price. Common next steps are 
 We don't need customer data for a Checkup. When we do build something, customer details stay in your own accounts and we don't paste them into AI tools. Financial, legal and health records stay out of every AI tool.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # Quick Repair
 
-Source: https://declank.ai/quick-repair
+Source: https://www.declank.ai/quick-repair
 
 > One 90-minute session to fix one thing your team keeps retyping, set up in a tool you already use.
 
@@ -171,12 +171,12 @@ A Quick Repair is one task in one session. If the free check turns up something 
 Quick Repairs are paid in full on the day. There's nothing to sign up for and nothing recurring.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # Get your voice back
 
-Source: https://declank.ai/content-repair
+Source: https://www.declank.ai/content-repair
 
 > When your posts, emails and review replies could belong to any business in town, customers notice. We make them sound like the people behind yours.
 
@@ -214,12 +214,12 @@ The second one is specific, local and sounds like a person. That's the whole job
 We don't write your posts every month. We fix what's there, give your team the guide and templates, and get out of the way. If something needs a refresh later, a [Tune-Up](/workflow-repair) covers it.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # Put AI to work where it helps
 
-Source: https://declank.ai/workflow-repair
+Source: https://www.declank.ai/workflow-repair
 
 > We connect the steps between an inquiry and a reply using tools your team already opens every day, and a person stays in charge of anything that matters.
 
@@ -260,12 +260,12 @@ Every build ends with a one-page sheet called "how this works and how to turn it
 We don't build custom software, and we don't build chatbots that answer your customers with nobody checking. We set up assistants your team uses to draft, so the person sending stays in control.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # Help your team get comfortable with AI
 
-Source: https://declank.ai/ai-training
+Source: https://www.declank.ai/ai-training
 
 > Training built around the work your team already does, not a slideshow about the future.
 
@@ -300,12 +300,12 @@ Small-group sessions for owners and staff from different businesses. Practical, 
 Claude and ChatGPT assistants, AI features inside the office tools you already pay for, and AI site builders. We recommend a paid plan for anyone using AI seriously at work. The free versions are fine for trying things out, not for running a business on.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # How can a small business in Tucson actually use AI?
 
-Source: https://declank.ai/answers/how-small-businesses-use-ai
+Source: https://www.declank.ai/answers/how-small-businesses-use-ai
 
 > Start with one task your team repeats every week. For most small businesses, AI helps most in three places, which are customer messages, repetitive office work and getting the team working the same way. Keep a person in charge of anything involving money, health, legal matters or an upset customer.
 
@@ -344,12 +344,12 @@ AI plugs into almost any business. Whether you run a dry cleaner, a dental offic
 If you'd like help picking the first task, the [AI Checkup](/ai-checkup) is free.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # What is AI slop, and how do you spot it on a business's page?
 
-Source: https://declank.ai/answers/what-is-ai-slop
+Source: https://www.declank.ai/answers/what-is-ai-slop
 
 > AI slop is low-effort content that customers can feel, like captions that could belong to anyone, the same reply under every review, or photos that don't match what's sold. It isn't always made by AI. The fix is the same either way, which is specific, accurate words and real photos.
 
@@ -382,12 +382,12 @@ No. We use AI every day. The problem is generic, inaccurate or unreviewed work r
 If you'd rather have someone else look, the [Slop Check](/slop-check) is free.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # Why do our review replies sound robotic, and how do we fix them?
 
-Source: https://declank.ai/answers/why-review-replies-sound-robotic
+Source: https://www.declank.ai/answers/why-review-replies-sound-robotic
 
 > They sound robotic because one reply gets written once and pasted under every review. To fix it, mention one real detail the customer gave, thank them like a person, keep it short and have someone on the team send it. A template can set the structure, but the words should change every time.
 
@@ -421,12 +421,12 @@ Yes, if it has something to work with. Give your assistant a short voice guide, 
 Setting this up is a common [Quick Repair](/quick-repair): a review-reply kit your team can use for good reviews and bad ones.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # How much does AI help cost for a small business?
 
-Source: https://declank.ai/answers/ai-help-cost
+Source: https://www.declank.ai/answers/ai-help-cost
 
 > With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a Quick Repair from $150. We don't do retainers or monthly plans.
 
@@ -467,12 +467,12 @@ The main one is the AI tools themselves. We recommend a paid plan for anyone usi
 Because the goal is for your team to run it without us. We build it, teach your team and hand over the keys. If something needs refreshing later, you book a Tune-Up.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # How does a local business get recommended by ChatGPT and Google's AI?
 
-Source: https://declank.ai/answers/get-recommended-by-chatgpt
+Source: https://www.declank.ai/answers/get-recommended-by-chatgpt
 
 > AI assistants lean on what the web says about you as much as on your own site. That means a complete Google Business Profile, reviews that mention specifics, matching listings everywhere and clear pages that say what you do, what it costs and where. Nobody can guarantee a spot, but you can check where you stand in ten minutes.
 
@@ -501,12 +501,12 @@ Ask ChatGPT, Google's AI Mode and Claude three questions a real customer would a
 That's the "Gets recommended" reading in our free [Slop Check](/slop-check), and fixing what it finds, like a profile or listings cleanup, is a common [Quick Repair](/quick-repair).
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
 
 
 # Frequently asked questions
 
-Source: https://declank.ai/faq
+Source: https://www.declank.ai/faq
 
 > The questions we hear most, answered plainly. If yours isn't here, ask us directly.
 
@@ -599,4 +599,4 @@ We don't promise to identify who or what wrote it. We look at how it reads, whic
 Yes. We don't do monthly content or retainers, custom software, websites that need heavy custom features, or work involving patient records, client financial or legal records, or payment data. We also don't offer Spanish-language or bilingual work at this time. If that's what you need, we're happy to point you to someone who does.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

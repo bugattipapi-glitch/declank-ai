@@ -1,6 +1,6 @@
 # Help your team get comfortable with AI
 
-Source: https://declank.ai/ai-training
+Source: https://www.declank.ai/ai-training
 
 > Training built around the work your team already does, not a slideshow about the future.
 
@@ -35,4 +35,4 @@ Small-group sessions for owners and staff from different businesses. Practical, 
 Claude and ChatGPT assistants, AI features inside the office tools you already pay for, and AI site builders. We recommend a paid plan for anyone using AI seriously at work. The free versions are fine for trying things out, not for running a business on.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

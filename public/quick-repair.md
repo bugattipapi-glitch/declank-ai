@@ -1,6 +1,6 @@
 # Quick Repair
 
-Source: https://declank.ai/quick-repair
+Source: https://www.declank.ai/quick-repair
 
 > One 90-minute session to fix one thing your team keeps retyping, set up in a tool you already use.
 
@@ -38,4 +38,4 @@ A Quick Repair is one task in one session. If the free check turns up something 
 Quick Repairs are paid in full on the day. There's nothing to sign up for and nothing recurring.
 
 ---
-Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
+Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona
