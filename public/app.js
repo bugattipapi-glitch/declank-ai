@@ -71,7 +71,7 @@ const c=$('#scene'),ctx=c.getContext('2d');ctx.imageSmoothingEnabled=false;
 let reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,moving=!reduced,visible=true,lampOn=true,frame=0,clock=0;
 
 const mobileScene=matchMedia('(max-width: 767px)');
-const cactusFrames=['tucson-cactus','tucson-cactus-tubes-dim','tucson-cactus-bulbs-dim'].map(name=>{const image=new Image();image.src='/assets/'+name+'.png';image.onload=()=>{scene();drawPersistentCactus();};return image;});
+const cactusFrames=['tucson-cactus','tucson-cactus-tubes-dim','tucson-cactus-bulbs-dim'].map(name=>{const image=new Image();image.src='/assets/'+name+'.png';image.onload=()=>drawPersistentCactus();return image;});
 let cactusState=0;
 const storefront=new Image();storefront.src="/assets/pueblo-storefront.gif";storefront.onload=()=>scene();
 const sprite=new Image();sprite.src="/assets/replicant-states.gif"; sprite.onload=()=>{buildFigures();layout();};
@@ -143,36 +143,15 @@ figureDark=k;
 }
 function figureBox(mobile){const light=streetlightLayout(mobile);return{x:Math.round(light.bulbX-FIGURE.w/2+2),y:mobile?FIGURE.mobileY:FIGURE.desktopY};}
 function drawFigure(mobile){const art=lampOn?figureLit:figureDark;if(!art)return;const b=figureBox(mobile);ctx.imageSmoothingEnabled=false;ctx.drawImage(art,b.x,b.y,FIGURE.w,FIGURE.h);}
-// Hero neon cactus placement in scene units (384 wide): sits in front of the mountains,
-// clear of the hero copy on the left and the streetlight/man on the right.
-let heroSign={x:138,y:44,w:44};
+// On desktop, slide the scene right only as far as needed to keep the man clear of the hero copy.
 function layoutScene(){
 c.style.transform='';
-if(mobileScene.matches){
-heroSign={x:218,y:22,w:44};
-return;
-}
+if(mobileScene.matches)return;
 const box=c.getBoundingClientRect(),unit=box.width/384;
 let textRight=0;
 document.querySelectorAll('.hero-copy > *').forEach(el=>{const range=document.createRange();range.selectNodeContents(el);textRight=Math.max(textRight,range.getBoundingClientRect().right);});
-const lampEdge=181,desiredW=45,minW=32;
-// Shift the scene right if needed so both the cactus and the man stay clear of hero copy
-const neededShift=Math.ceil(textRight+16-(box.left+(lampEdge-desiredW-4)*unit));
-const shift=Math.max(0,Math.min(neededShift,140));
+const figureLeft=box.left+(figureBox(false).x+3)*unit,shift=Math.ceil(textRight+20-figureLeft);
 if(shift>0)c.style.transform='translateX('+shift+'px)';
-const shiftedLeft=box.left+shift;
-let x=Math.max(122,(textRight-shiftedLeft)/unit+4);
-let w=Math.min(desiredW,lampEdge-x-3);
-if(w<minW){w=minW;x=lampEdge-w-3;}
-heroSign={x,y:170-w*236/78,w};
-}
-function drawHeroSign(){
-if(!heroSign)return;
-const neon=cactusFrames[cactusState];
-if(neon.complete&&neon.naturalWidth){
-ctx.imageSmoothingEnabled=false;
-ctx.drawImage(neon,heroSign.x,heroSign.y,heroSign.w,heroSign.w*236/78);
-}
 }
 function scene(){
 ctx.setTransform(2,0,0,2,0,0);
@@ -185,8 +164,6 @@ poly([[0,118],[44,111],[61,117],[84,105],[102,112],[129,103],[153,116],[183,110]
 rect(11,115,62,45,'#1e242b');rect(13,111,58,5,'#393339');rect(19,126,12,17,'#0c131e');rect(46,127,15,12,'#53402d');rect(48,129,11,8,'#a36939');rect(53,129,1,8,'#3c3031');
 rect(92,119,36,41,'#222b33');rect(89,115,42,5,'#404047');rect(99,130,20,10,'#101826');rect(101,132,16,2,'#2d6168');
 cactus(82,157,1.3,'#0c1720');cactus(168,157,1.4,'#0c1720');cactus(370,160,1.8,'#0a121b');
-// Glowing neon Tucson cactus stands in front of the mountains at the top of the page.
-drawHeroSign();
 // Pueblo Revival repair shop with a deep doorway, vigas and worn adobe stucco.
 if(storefront.complete&&storefront.naturalWidth){ctx.imageSmoothingEnabled=false;ctx.drawImage(storefront,211,mobile?115:51,158,115);}
 // Wet pavement, scattered neon reflections and curb stones.
@@ -212,12 +189,12 @@ new IntersectionObserver(entries=>{if(entries[0].isIntersecting)$('#mobile-cta')
 const neonSign=$('#tucson-neon'),neonCanvas=$('#neon-sign'),neonContext=neonCanvas.getContext('2d');
 neonContext.imageSmoothingEnabled=false;
 function drawPersistentCactus(){const image=cactusFrames[cactusState];if(!image.complete||!image.naturalWidth)return;neonContext.clearRect(0,0,78,236);neonContext.drawImage(image,0,0,78,236);}
-function updatePersistentNeon(){const hero=$('.hero').getBoundingClientRect();neonSign.classList.toggle('is-visible',hero.bottom<120);}
+function updatePersistentNeon(){const hero=$('.hero').getBoundingClientRect();neonSign.classList.toggle('in-hero',hero.bottom>260);}
 function layout(){c.height=mobileScene.matches?500:432;ctx.imageSmoothingEnabled=false;layoutScene();updatePersistentNeon();scene();}
 window.addEventListener('scroll',updatePersistentNeon,{passive:true});
 window.addEventListener('resize',layout);layout();if(document.fonts)document.fonts.ready.then(layout);
 let neonTimer,neonFlashTimer;
-function setCactusState(state){cactusState=state;drawPersistentCactus();scene();}
+function setCactusState(state){cactusState=state;drawPersistentCactus();}
 function scheduleNeon(){clearTimeout(neonTimer);if(reduced||document.hidden)return;neonTimer=setTimeout(()=>{setCactusState(Math.random()<.7?1:2);neonFlashTimer=setTimeout(()=>{setCactusState(0);scheduleNeon();},70+Math.random()*70);},4500+Math.random()*11000);}
 // The streetlight: steady for a few seconds, then a burst of flickers. Sometimes it catches; sometimes it stays dark for a while.
 let lampTimer;
