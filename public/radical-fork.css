@@ -24,6 +24,31 @@ h1, h2, h3, .rate-price, .diag-code {
   font-feature-settings: "liga" 0, "clig" 0;
 }
 
+/* Neon cactus shows full-color in front of the hero mountains first, then fades in on the left margin when scrolling down */
+.tucson-neon {
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.tucson-neon.is-visible {
+  opacity: 0.22;
+}
+
+@media (max-width: 767px) {
+  .tucson-neon.is-visible {
+    opacity: 0.16;
+  }
+}
+
+/* Clear the hero left scrim right after the copy so the neon cactus glows cleanly in front of the mountains */
+@media (min-width: 768px) {
+  .hero:after {
+    background:
+      linear-gradient(90deg, #0a0d16 0%, #0a0d16f2 30%, #0a0d1666 44%, transparent 56%),
+      linear-gradient(0deg, #0a0d16 0%, transparent 22%);
+  }
+}
+
 /* Subtle fork indicator bar (easy to remove if promoted) */
 .fork-ribbon {
   background: #101b2a;
