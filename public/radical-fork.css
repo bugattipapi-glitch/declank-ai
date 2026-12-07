@@ -24,12 +24,6 @@ h1, h2, h3, .rate-price, .diag-code {
   font-feature-settings: "liga" 0, "clig" 0;
 }
 
-/* Soften fixed neon cactus behind readable content so left margins stay crisp */
-.tucson-neon,
-.tucson-neon.is-visible {
-  opacity: 0.13;
-}
-
 /* Subtle fork indicator bar (easy to remove if promoted) */
 .fork-ribbon {
   background: #101b2a;
