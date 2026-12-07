@@ -12,15 +12,17 @@ Run by Jason, who comes from business operations and software implementation, no
 ## Prices at a glance
 
 - Slop Check and AI Checkup: free
-- Quick Repair: $150 (one 90-minute session, paid on the day, credited toward a bigger job booked within 30 days)
+- Quick Repair: from $150 (one 90-minute session, paid on the day, credited toward a bigger job booked within 30 days)
 - AI Game Plan: from $350
 - Owner Coaching: from $450 (three sessions)
 - Team Workshop: from $500 (two hours, up to ten staff)
 - Voice Reset: from $750
 - Workflow Repair: from $1,000
 - Ghost in the Machine (full-site copy repair): from $1,500
-- Tune-Up: $150–$300 per visit
+- Tune-Up: from $150 per visit
 - Robot Rehab public workshops: from $49 per seat
+
+Every price is a starting price: we name it up front and keep close to it, adjusting only when a business needs more or less than the standard version.
 
 Founding clients: the first three Tucson businesses get 50% off any repair or workshop in exchange for an honest Google review and permission to share the before-and-after.
 
@@ -38,7 +40,7 @@ Larger projects are 50% up front and 50% on delivery. Every build ends with a ha
 
 - [Slop Check](https://declank.ai/slop-check.md): A free review of what customers see online: posts, review replies, website and photos. One observation, one fix and a price within two business days.
 - [AI Checkup](https://declank.ai/ai-checkup.md): A free, casual conversation about how your business runs and where AI could take repetitive work off your desk. One observation, one fix and a price.
-- [Quick Repair](https://declank.ai/quick-repair.md): One 90-minute session for $150. We rewrite one reply your team keeps retyping, set it up in a tool you already use and train one person to send it.
+- [Quick Repair](https://declank.ai/quick-repair.md): One 90-minute session from $150. We rewrite one reply your team keeps retyping, set it up in a tool you already use and train one person to send it.
 - [Content repair](https://declank.ai/content-repair.md): Posts, emails, review replies and website copy that sound like your business again. Voice Reset from $750; full-site copy repair from $1,500. Fixed prices.
 - [Automations](https://declank.ai/workflow-repair.md): AI automations for review replies, inquiries and follow-ups in tools you already use, with a person approving what matters. From $1,000. Planning from $350.
 - [AI training](https://declank.ai/ai-training.md): Hands-on AI training built around your team's real tasks. Team Workshop from $500, Owner Coaching from $450, public Robot Rehab workshops from $49 a seat.
@@ -48,7 +50,7 @@ Larger projects are 50% up front and 50% on delivery. Every build ends with a ha
 - [How small businesses use AI](https://declank.ai/answers/how-small-businesses-use-ai.md): Start with one task you repeat every week. AI helps most with customer messages, repetitive office work and team habits. Examples, and where not to use it.
 - [What is AI slop?](https://declank.ai/answers/what-is-ai-slop.md): AI slop is low-effort content customers can feel: generic captions, copy-paste review replies, fake-looking photos. Six signs and the fix for each.
 - [Robotic review replies](https://declank.ai/answers/why-review-replies-sound-robotic.md): Review replies sound robotic when one template gets pasted everywhere. Name a real detail, keep it short and have a person send it. Examples inside.
-- [What AI help costs](https://declank.ai/answers/ai-help-cost.md): From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a $150 Quick Repair.
+- [What AI help costs](https://declank.ai/answers/ai-help-cost.md): From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a Quick Repair from $150.
 - [Getting recommended by AI](https://declank.ai/answers/get-recommended-by-chatgpt.md): AI assistants pick local businesses using Google profiles, reviews, directory listings and clear service pages. A checklist and a 10-minute self-test.
 
 ## FAQ

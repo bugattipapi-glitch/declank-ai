@@ -12,15 +12,17 @@ Run by Jason, who comes from business operations and software implementation, no
 ## Prices at a glance
 
 - Slop Check and AI Checkup: free
-- Quick Repair: $150 (one 90-minute session, paid on the day, credited toward a bigger job booked within 30 days)
+- Quick Repair: from $150 (one 90-minute session, paid on the day, credited toward a bigger job booked within 30 days)
 - AI Game Plan: from $350
 - Owner Coaching: from $450 (three sessions)
 - Team Workshop: from $500 (two hours, up to ten staff)
 - Voice Reset: from $750
 - Workflow Repair: from $1,000
 - Ghost in the Machine (full-site copy repair): from $1,500
-- Tune-Up: $150–$300 per visit
+- Tune-Up: from $150 per visit
 - Robot Rehab public workshops: from $49 per seat
+
+Every price is a starting price: we name it up front and keep close to it, adjusting only when a business needs more or less than the standard version.
 
 Founding clients: the first three Tucson businesses get 50% off any repair or workshop in exchange for an honest Google review and permission to share the before-and-after.
 
@@ -135,7 +137,7 @@ Source: https://declank.ai/quick-repair
 
 > One 90-minute session to fix one thing your team keeps retyping, set up in a tool you already use.
 
-- **Price:** $150, paid on the day
+- **Price:** From $150, paid on the day
 - **Time:** One 90-minute session
 - **You keep:** The template and the guides for using it
 - **Credit:** The fee counts toward a bigger job booked within 30 days
@@ -223,7 +225,7 @@ Source: https://declank.ai/workflow-repair
 
 - **Workflow Repair:** From $1,000
 - **AI Game Plan:** From $350
-- **Tune-Up:** $150–$300 per visit
+- **Tune-Up:** From $150 per visit
 - **Payment:** 50% up front, 50% on delivery (Tune-Ups paid on the day)
 
 ## Workflow Repair (from $1,000)
@@ -245,7 +247,7 @@ A person approves the workflow, the wording and the direction. AI can run the lo
 
 For when there are several competing priorities and you're not sure where to start. We map how the work happens today, rank the opportunities and hand you a written sequence and scope for the first build. You can build it with us, with someone else or yourself.
 
-## Tune-Up ($150–$300 per visit)
+## Tune-Up (from $150 per visit)
 
 Tools change and templates go stale. Book a return visit when something needs refreshing or your team wants to adjust the setup. We suggest one about 90 days after a build.
 
@@ -426,7 +428,7 @@ Free check: https://declank.ai/#slop-check · jason@declank.ai · Replicant Repa
 
 Source: https://declank.ai/answers/ai-help-cost
 
-> With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a $150 Quick Repair. We don't do retainers or monthly plans.
+> With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a Quick Repair from $150. We don't do retainers or monthly plans.
 
 ## Our prices
 
@@ -434,8 +436,8 @@ Source: https://declank.ai/answers/ai-help-cost
 | --- | --- | --- |
 | [Slop Check](/slop-check) | Review of what customers see | Free |
 | [AI Checkup](/ai-checkup) | Review of how the business works | Free |
-| [Quick Repair](/quick-repair) | One task fixed in a 90-minute session | $150 |
-| [Tune-Up](/workflow-repair) | Return visit to refresh a setup | $150–$300 |
+| [Quick Repair](/quick-repair) | One task fixed in a 90-minute session | From $150 |
+| [Tune-Up](/workflow-repair) | Return visit to refresh a setup | From $150 |
 | [AI Game Plan](/workflow-repair) | Ranked plan and scope for the first build | From $350 |
 | [Owner Coaching](/ai-training) | Three one-on-one sessions | From $450 |
 | [Team Workshop](/ai-training) | Two hours, up to ten staff | From $500 |
@@ -548,7 +550,7 @@ Yes. A lot of the work is behind the counter, like answering inquiries, followin
 
 ### How much does it cost?
 
-The checks are free. Paid work starts with a $150 Quick Repair, and larger projects run from a few hundred to a few thousand dollars. See [what AI help costs](/answers/ai-help-cost) for the full list.
+The checks are free. Paid work starts with a Quick Repair from $150, and larger projects run from a few hundred to a few thousand dollars. See [what AI help costs](/answers/ai-help-cost) for the full list.
 
 ### How do I pay?
 

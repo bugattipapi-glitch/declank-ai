@@ -4,7 +4,7 @@ Source: https://declank.ai/quick-repair
 
 > One 90-minute session to fix one thing your team keeps retyping, set up in a tool you already use.
 
-- **Price:** $150, paid on the day
+- **Price:** From $150, paid on the day
 - **Time:** One 90-minute session
 - **You keep:** The template and the guides for using it
 - **Credit:** The fee counts toward a bigger job booked within 30 days

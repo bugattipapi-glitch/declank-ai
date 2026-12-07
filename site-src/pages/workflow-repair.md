@@ -12,7 +12,7 @@ parent: {name: Repairs, href: "/#repairs"}
 glance:
   - Workflow Repair: From $1,000
   - AI Game Plan: From $350
-  - Tune-Up: $150–$300 per visit
+  - Tune-Up: From $150 per visit
   - Payment: 50% up front, 50% on delivery (Tune-Ups paid on the day)
 services:
   - name: Workflow Repair
@@ -26,7 +26,7 @@ services:
   - name: Tune-Up
     serviceType: AI workflow maintenance visit
     description: A return visit when a tool changes, a template needs refreshing or the team wants to adjust the setup.
-    price: {minPrice: 150, maxPrice: 300}
+    price: {minPrice: 150}
 related: [ai-checkup, quick-repair, answers/how-small-businesses-use-ai, answers/ai-help-cost]
 ---
 ## Workflow Repair (from $1,000)
@@ -48,7 +48,7 @@ A person approves the workflow, the wording and the direction. AI can run the lo
 
 For when there are several competing priorities and you're not sure where to start. We map how the work happens today, rank the opportunities and hand you a written sequence and scope for the first build. You can build it with us, with someone else or yourself.
 
-## Tune-Up ($150–$300 per visit)
+## Tune-Up (from $150 per visit)
 
 Tools change and templates go stale. Book a return visit when something needs refreshing or your team wants to adjust the setup. We suggest one about 90 days after a build.
 

@@ -12,15 +12,17 @@ Run by Jason, who comes from business operations and software implementation, no
 ## Prices at a glance
 
 - Slop Check and AI Checkup: free
-- Quick Repair: $150 (one 90-minute session, paid on the day, credited toward a bigger job booked within 30 days)
+- Quick Repair: from $150 (one 90-minute session, paid on the day, credited toward a bigger job booked within 30 days)
 - AI Game Plan: from $350
 - Owner Coaching: from $450 (three sessions)
 - Team Workshop: from $500 (two hours, up to ten staff)
 - Voice Reset: from $750
 - Workflow Repair: from $1,000
 - Ghost in the Machine (full-site copy repair): from $1,500
-- Tune-Up: $150–$300 per visit
+- Tune-Up: from $150 per visit
 - Robot Rehab public workshops: from $49 per seat
+
+Every price is a starting price: we name it up front and keep close to it, adjusting only when a business needs more or less than the standard version.
 
 Founding clients: the first three Tucson businesses get 50% off any repair or workshop in exchange for an honest Google review and permission to share the before-and-after.
 

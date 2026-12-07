@@ -2,11 +2,11 @@
 order: 10
 type: answer
 title: "How Much Does AI Help Cost for a Small Business? | Replicant Repair"
-description: From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a $150 Quick Repair.
+description: From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a Quick Repair from $150.
 short: What AI help costs
 eyebrow: ANSWERS · PRICING
 h1: How much does AI help cost for a small business?
-lead: With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a $150 Quick Repair. We don't do retainers or monthly plans.
+lead: With us, it ranges from free to a few thousand dollars, always as a fixed price agreed before any work starts. Most businesses start with a free check and a Quick Repair from $150. We don't do retainers or monthly plans.
 parent: {name: Answers, href: /answers}
 published: 2026-12-06
 about: [AI consulting prices, small business AI cost]
@@ -18,8 +18,8 @@ related: [quick-repair, ai-checkup, workflow-repair, faq]
 | --- | --- | --- |
 | [Slop Check](/slop-check) | Review of what customers see | Free |
 | [AI Checkup](/ai-checkup) | Review of how the business works | Free |
-| [Quick Repair](/quick-repair) | One task fixed in a 90-minute session | $150 |
-| [Tune-Up](/workflow-repair) | Return visit to refresh a setup | $150–$300 |
+| [Quick Repair](/quick-repair) | One task fixed in a 90-minute session | From $150 |
+| [Tune-Up](/workflow-repair) | Return visit to refresh a setup | From $150 |
 | [AI Game Plan](/workflow-repair) | Ranked plan and scope for the first build | From $350 |
 | [Owner Coaching](/ai-training) | Three one-on-one sessions | From $450 |
 | [Team Workshop](/ai-training) | Two hours, up to ten staff | From $500 |

@@ -2,14 +2,14 @@
 order: 3
 type: service
 title: Quick Repair, One AI Fix in 90 Minutes | Replicant Repair, Tucson
-description: One 90-minute session for $150. We rewrite one reply your team keeps retyping, set it up in a tool you already use and train one person to send it.
+description: One 90-minute session from $150. We rewrite one reply your team keeps retyping, set it up in a tool you already use and train one person to send it.
 short: Quick Repair
 eyebrow: THE REPAIR COUNTER · ONE-OFF PILOT
 h1: Quick Repair
 lead: One 90-minute session to fix one thing your team keeps retyping, set up in a tool you already use.
 parent: {name: Repairs, href: "/#repairs"}
 glance:
-  - Price: $150, paid on the day
+  - Price: From $150, paid on the day
   - Time: One 90-minute session
   - You keep: The template and the guides for using it
   - Credit: The fee counts toward a bigger job booked within 30 days
@@ -17,7 +17,7 @@ services:
   - name: Quick Repair
     serviceType: Small business AI setup session
     description: A 90-minute session that rewrites one recurring customer reply or task, sets it up in a tool the business already uses and trains one staff member to use it.
-    price: 150
+    price: {minPrice: 150}
 related: [slop-check, workflow-repair, answers/why-review-replies-sound-robotic, answers/ai-help-cost]
 cta_title: Bring us one task
 cta_text: Tell us the reply or task your team keeps retyping. We'll confirm whether a Quick Repair fits and what it costs.
