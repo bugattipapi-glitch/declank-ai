@@ -1,0 +1,733 @@
+/* Radical Fork Stylesheet — Replicant Repair ("Pull Into the Bay" Redesign)
+   Builds cleanly on top of /styles.css and /pages.css while preserving all
+   original animated canvas art, Tucson neon cactus, and personal workbench shots. */
+
+/* 1. Recreated SVG Wordmark + Crisp Legibility Upgrades */
+.wordmark-svg {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
+.wordmark {
+  gap: 0;
+}
+
+/* Slightly more legible body copy & zero ligature glitches in Pixelify Sans */
+body {
+  font: 17.5px/1.64 'IBM Plex Sans', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .rate-price, .diag-code {
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0;
+}
+
+/* Soften fixed neon cactus behind readable content so left margins stay crisp */
+.tucson-neon,
+.tucson-neon.is-visible {
+  opacity: 0.13;
+}
+
+/* Subtle fork indicator bar (easy to remove if promoted) */
+.fork-ribbon {
+  background: #101b2a;
+  border-bottom: 1px solid #2b4456;
+  padding: 7px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.fork-ribbon .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 18px;
+}
+
+.fork-pill {
+  display: inline-block;
+  font: 16px/1.1 var(--terminal);
+  letter-spacing: 1.2px;
+  background: var(--cyan);
+  color: var(--night);
+  padding: 1px 8px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.fork-ribbon a {
+  color: var(--cyan);
+  border-bottom: 1px solid #3fe0e855;
+}
+
+/* 2. Mobile Nav Fix: Clean opaque drawer in document flow below sticky bar — NEVER covers hero H1 */
+@media (max-width: 767px) {
+  .wordmark-svg {
+    height: 36px;
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 70px;
+    padding: 12px 0;
+    gap: 12px;
+  }
+
+  .nav-links {
+    position: static;
+    width: 100%;
+    order: 4;
+    padding: 16px 0 6px;
+    margin-top: 4px;
+    background: transparent;
+    border-bottom: 0;
+    border-top: 1px solid #2c3e52;
+  }
+
+  .nav-links.open {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .nav-links.open a {
+    display: block;
+    padding: 10px 12px;
+    background: #121b2b;
+    border: 1px solid #2c3848;
+    font-size: 15px;
+  }
+
+  .nav-links.open .mobile-nav-cta {
+    grid-column: 1 / -1;
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--night);
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 3px 3px 0 #60252a;
+  }
+}
+
+@media (min-width: 768px) {
+  .mobile-nav-cta {
+    display: none;
+  }
+}
+
+/* 3. Hero Refinements (keeps original #scene canvas intact) */
+.hero h1 {
+  font-size: clamp(40px, 4.3vw, 60px);
+  line-height: 1.08;
+  letter-spacing: -0.8px;
+  margin-bottom: 20px;
+}
+
+.hero .intro {
+  font-size: 19px;
+  color: #d8dce4;
+  max-width: 540px;
+  line-height: 1.62;
+  margin-bottom: 28px;
+}
+
+.hero .check-subtitle {
+  margin: 16px 0 0;
+  max-width: 54ch;
+  color: #b7c0ce;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.hero .check-subtitle .text-link {
+  color: var(--ink);
+  border-bottom: 1px solid #ff9a3c88;
+}
+
+.hero .check-subtitle .text-link:hover {
+  color: var(--cyan);
+  border-bottom-color: var(--cyan);
+}
+
+/* 4. SECTION 2: THE DIAGNOSTIC BENCH ("Pull Into a Bay" Interactive Terminal) */
+.bench-section {
+  background: #0d1320;
+}
+
+.bench-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 34px;
+}
+
+.bench-head p {
+  max-width: 440px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.bench-shell {
+  border: 1px solid #355263;
+  background: #0a101b;
+  box-shadow: 10px 10px 0 #060911;
+}
+
+.bench-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 20px;
+  background: #142231;
+  border-bottom: 1px solid #2e4858;
+  font: 19px var(--terminal);
+  letter-spacing: 1.4px;
+  color: var(--cyan);
+}
+
+.bench-bar-right {
+  color: var(--orange);
+}
+
+.bench-grid {
+  display: grid;
+  grid-template-columns: minmax(270px, 0.92fr) minmax(0, 1.38fr);
+}
+
+.bench-list {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+  background: #0c121e;
+}
+
+.diag-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  width: 100%;
+  flex: 1;
+  text-align: left;
+  padding: 20px 22px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.diag-btn:last-child {
+  border-bottom: 0;
+}
+
+.diag-btn:hover {
+  background: #121b2a;
+  color: var(--ink);
+}
+
+.diag-btn[aria-selected="true"] {
+  background: #172030;
+  color: var(--ink);
+  box-shadow: inset 4px 0 0 var(--orange);
+}
+
+.diag-code {
+  font: 18px var(--terminal);
+  letter-spacing: 1.4px;
+  color: #6f8299;
+}
+
+.diag-btn[aria-selected="true"] .diag-code {
+  color: var(--orange);
+}
+
+.diag-title {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: inherit;
+}
+
+.diag-sub {
+  font-size: 13.5px;
+  color: #8c98ab;
+  line-height: 1.4;
+}
+
+.diag-panels {
+  padding: 32px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.diag-panel[hidden] {
+  display: none;
+}
+
+.diag-kicker {
+  font: 19px var(--terminal);
+  letter-spacing: 1.4px;
+  color: var(--cyan);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.diag-panel h3 {
+  font-size: clamp(25px, 2.4vw, 31px);
+  margin: 0 0 12px;
+}
+
+.diag-finding {
+  color: #cdd3de;
+  font-size: 16.5px;
+  margin-bottom: 22px;
+}
+
+.diag-compare {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.diag-box {
+  padding: 15px 18px;
+  font-size: 15.5px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.diag-box--before {
+  background: #0d1422;
+  border: 1px dashed #435266;
+  color: #9ba5b8;
+}
+
+.diag-box--after {
+  background: #151c29;
+  border: 1px solid #38495e;
+  border-left: 4px solid var(--orange);
+  color: var(--ink);
+}
+
+.diag-box b {
+  display: block;
+  font: 400 17px var(--terminal);
+  letter-spacing: 1.3px;
+  margin-bottom: 4px;
+  color: #7d8ba0;
+}
+
+.diag-box--after b {
+  color: var(--orange);
+}
+
+/* Mini example switcher inside Symptom 03 (keeps the iconic Tucson slop examples!) */
+.voice-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.voice-chip {
+  background: #101827;
+  border: 1px solid #35475c;
+  color: var(--muted);
+  padding: 5px 12px;
+  font: 17px var(--terminal);
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.voice-chip[aria-pressed="true"] {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: #132534;
+}
+
+.diag-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.diag-rx {
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.diag-rx strong {
+  display: block;
+  color: var(--human);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* 5. SECTION 3: "WHAT CHANGES IN A NORMAL WEEK" (Shop Log Timeline) */
+.week-section {
+  background: var(--night);
+}
+
+.week-log {
+  border: 1px solid var(--line);
+  background: #0d1421;
+  margin-bottom: 34px;
+}
+
+.week-row {
+  display: grid;
+  grid-template-columns: 200px 1fr 1fr;
+  border-bottom: 1px solid var(--line);
+}
+
+.week-row:last-child {
+  border-bottom: 0;
+}
+
+.week-when {
+  padding: 24px 22px;
+  background: #121b2b;
+  border-right: 1px solid var(--line);
+}
+
+.week-when .mono {
+  color: var(--orange);
+  font-size: 19px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.week-when strong {
+  font-size: 16px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.week-col {
+  padding: 24px 26px;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.week-col--old {
+  border-right: 1px solid var(--line);
+  color: #9ba4b6;
+}
+
+.week-col--new {
+  color: var(--ink);
+  background: rgba(255, 154, 60, 0.035);
+}
+
+.week-tag {
+  display: block;
+  font: 17px var(--terminal);
+  letter-spacing: 1.2px;
+  color: #79879b;
+  margin-bottom: 6px;
+}
+
+.week-col--new .week-tag {
+  color: var(--cyan);
+}
+
+.how-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 24px 26px;
+  background: #111927;
+  border: 1px solid var(--line);
+}
+
+.how-beat .mono {
+  color: var(--orange);
+  font-size: 18px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.how-beat strong {
+  display: block;
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.how-beat p {
+  font-size: 14.5px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* 6. SECTION 4: THREE STARTING DOORS + MECHANIC'S SHOP RATE BOARD */
+.doors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 34px;
+}
+
+.door-card {
+  display: flex;
+  flex-direction: column;
+  background: #111a28;
+  border: 1px solid var(--line);
+  padding: 28px 25px;
+}
+
+.door-card--pilot {
+  border-color: #c2783e;
+  background: linear-gradient(180deg, #1d1a1c 0%, #111a28 100%);
+  box-shadow: 6px 6px 0 #070a12;
+}
+
+.door-kicker {
+  font: 19px var(--terminal);
+  letter-spacing: 1.4px;
+  color: var(--cyan);
+  margin-bottom: 8px;
+}
+
+.door-card--pilot .door-kicker {
+  color: var(--orange);
+}
+
+.door-card h3 {
+  font-size: 29px;
+  margin: 0 0 8px;
+}
+
+.door-price {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--human);
+  margin-bottom: 14px;
+}
+
+.door-price span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.door-card p {
+  font-size: 15.5px;
+  color: #c5ccd8;
+  margin-bottom: 16px;
+}
+
+.door-note {
+  font-size: 14px;
+  color: var(--cyan);
+  margin-bottom: 20px;
+}
+
+.door-foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+/* Posted Mechanic's Shop Rate Board */
+.rate-board {
+  border: 1px solid #3b4f62;
+  background: #0c1320;
+  padding: 28px 30px;
+}
+
+.rate-board-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 16px;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #2c3c4f;
+}
+
+.rate-board-head h3 {
+  font-size: 26px;
+  margin: 0;
+}
+
+.rate-board-head .mono {
+  color: var(--orange);
+  font-size: 19px;
+}
+
+.rate-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rate-row {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.9fr) minmax(0, 1.8fr) auto;
+  gap: 12px 24px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px dashed #2a394b;
+}
+
+.rate-row:last-child {
+  border-bottom: 0;
+}
+
+.rate-name a {
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1px dotted #60758c;
+}
+
+.rate-name a:hover {
+  color: var(--cyan);
+  border-bottom-color: var(--cyan);
+}
+
+.rate-desc {
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.rate-price {
+  font-family: var(--terminal);
+  font-size: 22px;
+  letter-spacing: 0.8px;
+  color: var(--human);
+  white-space: nowrap;
+}
+
+.boundaries-bar {
+  margin-top: 20px;
+  padding: 14px 18px;
+  background: #121b2b;
+  border-left: 3px solid var(--cyan);
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.boundaries-bar strong {
+  color: var(--ink);
+}
+
+/* 7. Inline Quick Form for Subpages (Google / Meta Ad Landing Pages) */
+.page-cta-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.inline-ad-form {
+  background: #0c1420;
+  border: 1px solid #3f5869;
+  padding: 20px 22px;
+}
+
+.inline-ad-form .field {
+  margin-bottom: 12px;
+}
+
+.inline-ad-form label {
+  font-size: 13.5px;
+  margin-bottom: 5px;
+}
+
+.inline-ad-form input,
+.inline-ad-form textarea {
+  min-height: 42px;
+  padding: 9px 11px;
+  font-size: 15px;
+}
+
+.inline-ad-form .btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* Ticket highlight flash when pre-filled from Diagnostic Bench */
+.form-shell.is-prefilled {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 2px rgba(255, 154, 60, 0.25);
+}
+
+/* Responsive overrides for new sections */
+@media (max-width: 980px) {
+  .bench-head {
+    display: block;
+  }
+  .bench-head p {
+    margin-top: 12px;
+    max-width: none;
+  }
+  .bench-grid {
+    grid-template-columns: 1fr;
+  }
+  .bench-list {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .diag-btn {
+    border-right: 1px solid var(--line);
+    padding: 16px;
+  }
+  .diag-btn:nth-child(2n) {
+    border-right: 0;
+  }
+  .week-row {
+    grid-template-columns: 1fr;
+  }
+  .week-when,
+  .week-col--old {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .how-strip,
+  .doors-grid,
+  .page-cta-grid {
+    grid-template-columns: 1fr;
+  }
+  .rate-row {
+    grid-template-columns: 1fr auto;
+  }
+  .rate-desc {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .bench-list {
+    grid-template-columns: 1fr;
+  }
+  .diag-btn {
+    border-right: 0;
+  }
+  .diag-panels {
+    padding: 22px 18px;
+  }
+  .rate-board {
+    padding: 22px 18px;
+  }
+}

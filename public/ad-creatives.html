@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Meta &amp; Instagram Ad Creatives (1:1 Square) | Replicant Repair</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600&family=VT323&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --night: #0a0d16;
+      --panel: #121a29;
+      --line: #2c3848;
+      --ink: #e9e6df;
+      --muted: #a3abbd;
+      --cyan: #3fe0e8;
+      --orange: #ff9a3c;
+      --red: #ff4f45;
+      --ticket: #ebe4d2;
+      --ticket-ink: #1a1814;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 24px 72px;
+      background: #06080e;
+      color: var(--ink);
+      font-family: 'IBM Plex Sans', sans-serif;
+    }
+    .studio-head {
+      max-width: 1140px;
+      margin: 0 auto 36px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+    .studio-head h1 {
+      font-family: 'Pixelify Sans', monospace;
+      font-variant-ligatures: none;
+      margin: 0 0 6px;
+      font-size: 34px;
+    }
+    .studio-head a { color: var(--cyan); }
+    .cards-wrap {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(480px, 540px));
+      justify-content: center;
+      gap: 40px;
+      align-items: start;
+    }
+    @media (max-width: 580px) { .cards-wrap { grid-template-columns: 1fr; } }
+    .ad-shell h2 {
+      font-family: 'VT323', monospace;
+      font-size: 24px;
+      letter-spacing: 1.4px;
+      color: var(--cyan);
+      margin: 0 0 12px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ad-card {
+      width: 100%;
+      max-width: 540px;
+      aspect-ratio: 1 / 1;
+      background: var(--night);
+      border: 2px solid var(--line);
+      position: relative;
+      overflow: hidden;
+      padding: 34px 36px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.65);
+    }
+    .ad-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(to bottom, transparent 0, transparent 3px, rgba(0, 0, 0, 0.14) 4px);
+    }
+    .ad-top { display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 2; }
+    .ad-logo { height: 38px; width: auto; }
+    .ad-pill { font-family: 'VT323', monospace; font-size: 21px; letter-spacing: 1.5px; color: var(--cyan); border: 1px solid rgba(63, 224, 232, 0.55); padding: 3px 12px; background: rgba(18, 26, 41, 0.88); }
+    .ad-mid { position: relative; z-index: 2; margin: auto 0; padding: 12px 0; }
+    .ad-h { font-family: 'Pixelify Sans', monospace; font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; font-size: 35px; line-height: 1.09; margin: 0 0 14px; color: var(--ink); }
+    .ad-h span { color: var(--orange); }
+    .ad-sub { font-size: 16px; line-height: 1.48; color: #d6dae4; margin: 0; }
+    .ad-footer { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .ad-cta { display: inline-block; background: var(--red); color: var(--night); font-weight: 700; font-size: 15px; padding: 10px 18px; box-shadow: 3px 3px 0 #60252a; }
+    .ad-url { font-family: 'VT323', monospace; font-size: 23px; letter-spacing: 1.5px; color: var(--cyan); }
+    .ad-1 {
+      background:
+        linear-gradient(180deg, rgba(10, 13, 22, 0.9) 0%, rgba(10, 13, 22, 0.78) 55%, rgba(10, 13, 22, 0.95) 100%),
+        url('/assets/pueblo-storefront.gif') right bottom / 65% auto no-repeat,
+        var(--night);
+      image-rendering: pixelated;
+    }
+    .ad-stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+    .ad-stat { background: rgba(18, 26, 41, 0.94); border: 1px solid var(--line); padding: 12px 14px; font-size: 13.5px; line-height: 1.38; color: #d6dae4; }
+    .ad-stat strong { display: block; font-family: 'VT323', monospace; font-size: 22px; color: var(--orange); letter-spacing: 1.2px; margin-bottom: 2px; }
+    .ad-2 { background: radial-gradient(circle at 80% 20%, rgba(255, 154, 60, 0.14), transparent 55%), var(--night); }
+    .mini-ticket { background: var(--ticket); color: var(--ticket-ink); padding: 18px 22px 22px; margin-top: 14px; transform: rotate(-1.2deg); box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55); clip-path: polygon(0 0, 100% 0, 100% 94%, 94% 100%, 88% 94%, 82% 100%, 76% 94%, 70% 100%, 64% 94%, 58% 100%, 52% 94%, 46% 100%, 40% 94%, 34% 100%, 28% 94%, 22% 100%, 16% 94%, 10% 100%, 4% 94%, 0 100%); }
+    .mini-ticket-head { font-family: 'VT323', monospace; font-size: 19px; letter-spacing: 1.2px; color: #554f43; display: flex; justify-content: space-between; }
+    .mini-ticket-title { font-family: 'Pixelify Sans', monospace; font-variant-ligatures: none; font-size: 25px; margin: 2px 0 8px; padding-bottom: 8px; border-bottom: 1px dashed #9d9483; }
+    .mini-ticket ul { list-style: none; margin: 0; padding: 0; font-size: 14px; line-height: 1.55; }
+    .mini-ticket li::before { content: "✓ "; font-weight: 700; }
+    .ad-3 { background: radial-gradient(circle at 20% 80%, rgba(63, 224, 232, 0.12), transparent 55%), var(--night); }
+    .slop-stack { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+    .slop-box { padding: 14px 16px; background: rgba(18, 26, 41, 0.94); border: 1px dashed #4a5970; font-size: 14.5px; line-height: 1.45; color: var(--ink); }
+    .slop-box--good { border: 1px solid rgba(255, 154, 60, 0.78); border-left: 4px solid var(--orange); background: rgba(255, 154, 60, 0.08); }
+    .slop-kicker { display: block; font-family: 'VT323', monospace; font-size: 20px; letter-spacing: 1.3px; color: var(--muted); margin-bottom: 3px; }
+    .slop-box--good .slop-kicker { color: var(--orange); }
+  </style>
+</head>
+<body>
+  <div class="studio-head">
+    <div>
+      <h1>Meta &amp; Instagram Ad Creative Studio</h1>
+      <p style="margin:0;color:var(--muted);">Built with your real pueblo storefront asset and recreated SVG logo. Plain-spoken copy, zero AI cadence.</p>
+    </div>
+    <a href="/">← Back to Radical Fork</a>
+  </div>
+  <div class="cards-wrap">
+    <div class="ad-shell">
+      <h2>AD 01 · TEAM AI WORKSHOP ($500 INTRO)</h2>
+      <div class="ad-card ad-1" id="ad-card-1">
+        <div class="ad-top"><img src="/assets/logo.svg" alt="Replicant Repair" class="ad-logo"><span class="ad-pill">TUCSON, AZ</span></div>
+        <div class="ad-mid">
+          <h3 class="ad-h">Everyone on your team is <span>winging it with AI.</span></h3>
+          <p class="ad-sub">A two-hour hands-on workshop built around the tasks your office actually repeats every week—with shared prompts and plain-English privacy rules.</p>
+          <div class="ad-stat-row">
+            <div class="ad-stat"><strong>$500 INTRO RATE</strong>Up to 10 staff · In-person or remote</div>
+            <div class="ad-stat"><strong>NO RETAINERS</strong>You keep the setup &amp; guides</div>
+          </div>
+        </div>
+        <div class="ad-footer"><span class="ad-cta">Free AI Checkup ↗</span><span class="ad-url">DECLANK.AI/AI-TRAINING</span></div>
+      </div>
+    </div>
+    <div class="ad-shell">
+      <h2>AD 02 · $150 QUICK REPAIR PILOT</h2>
+      <div class="ad-card ad-2" id="ad-card-2">
+        <div class="ad-top"><img src="/assets/logo.svg" alt="Replicant Repair" class="ad-logo"><span class="ad-pill">90-MIN PILOT</span></div>
+        <div class="ad-mid">
+          <h3 class="ad-h">Bring us the <span>one task</span> your office hates retyping.</h3>
+          <div class="mini-ticket">
+            <div class="mini-ticket-head"><span>REPLICANT REPAIR · TUCSON</span><span>$150 FLAT</span></div>
+            <div class="mini-ticket-title">QUICK REPAIR</div>
+            <ul>
+              <li>1 recurring inbox, quote, or review task</li>
+              <li>Built together in tools you already use</li>
+              <li>1 staff member walked through running it</li>
+              <li>Credits 100% toward bigger jobs (30 days)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ad-footer"><span class="ad-cta">See Quick Repair ↗</span><span class="ad-url">DECLANK.AI/QUICK-REPAIR</span></div>
+      </div>
+    </div>
+    <div class="ad-shell">
+      <h2>AD 03 · BEFORE / AFTER HOOK</h2>
+      <div class="ad-card ad-3" id="ad-card-3">
+        <div class="ad-top"><img src="/assets/logo.svg" alt="Replicant Repair" class="ad-logo"><span class="ad-pill">FREE CHECKUP</span></div>
+        <div class="ad-mid">
+          <h3 class="ad-h">Use AI without <span>sounding like a robot.</span></h3>
+          <div class="slop-stack">
+            <div class="slop-box"><span class="slop-kicker">DEFAULT ROBOT REPLY</span>“Thank you for your valuable feedback. We strive to provide exceptional care.”</div>
+            <div class="slop-box slop-box--good"><span class="slop-kicker">DECLANKED · 20 SECONDS</span>“Thanks for the kind words about our front desk, Ruben. We’ll pass them along to the team.”</div>
+          </div>
+        </div>
+        <div class="ad-footer"><span class="ad-cta">Free AI Checkup ↗</span><span class="ad-url">DECLANK.AI</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

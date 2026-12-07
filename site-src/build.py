@@ -31,7 +31,7 @@ TODAY = datetime.date.today().isoformat()
 AREA = "Tucson, Oro Valley, Marana, Sahuarita, Vail and the Catalina Foothills"
 
 HEADER = """<a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="/" aria-label="Replicant Repair home"><span class="eye-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name" aria-hidden="true">rEPLICANT<span>rEPAIr</span></span></a><div class="nav-links" id="nav-links"><a href="/slop-check">Free checks</a><a href="/#repairs">Repairs</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/#about">The human</a></div><a class="btn small" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">MENU +</button></nav></header>"""
+<header><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="/" aria-label="Replicant Repair home"><img src="/assets/logo.svg" alt="Replicant Repair" class="wordmark-svg" width="213" height="44"></a><div class="nav-links" id="nav-links"><a href="/#bench">Diagnose</a><a href="/#week">A normal week</a><a href="/#repairs">Shop rates</a><a href="/#about">The human</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/#slop-check" class="mobile-nav-cta">Free AI Checkup ↗</a></div><a class="btn small" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">MENU +</button></nav></header>"""
 
 FOOTER = f"""<footer><div class="wrap footer-grid"><div><strong>Human-finished in Tucson.</strong><span>© 2026 Replicant Repair · declank.ai</span></div><div class="footer-controls"><span>BASED IN TUCSON, ARIZONA</span></div></div>
 <div class="wrap footer-more"><nav class="footer-links" aria-label="Site pages"><a href="/slop-check">Slop Check</a><a href="/ai-checkup">AI Checkup</a><a href="/quick-repair">Quick Repair</a><a href="/content-repair">Content repair</a><a href="/workflow-repair">Automations</a><a href="/ai-training">AI training</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/llms.txt">For AI assistants</a></nav><p class="footer-area">Serving {AREA}, and businesses anywhere remotely. Email <a href="mailto:jason@declank.ai">jason@declank.ai</a>.</p></div></footer>"""
@@ -56,6 +56,7 @@ TEMPLATE = """<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Pixelify+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/pages.css">
+<link rel="stylesheet" href="/radical-fork.css">
 <script type="application/ld+json">
 {jsonld}
 </script>
@@ -72,12 +73,7 @@ TEMPLATE = """<!doctype html>
 <div class="prose">
 {body}
 </div>
-<aside class="page-cta" aria-label="Free check">
-<span class="mono">FREE CHECK · NO OBLIGATION</span>
-<h2>{cta_title}</h2>
-<p>{cta_text}</p>
-<a class="btn" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a>
-</aside>
+{cta_block}
 {related}
 </div>
 </main>
@@ -211,13 +207,42 @@ def render(p, by_slug):
         links = "".join(f'<li><a href="/{s}">{e(by_slug[s]["short"])} <span aria-hidden="true">→</span></a></li>' for s in p["related"])
         related = f'<nav class="related" aria-label="Related pages"><span class="mono">KEEP READING</span><ul>{links}</ul></nav>'
 
+    cta_title = e(p.get("cta_title", "What would you like off your desk?"))
+    cta_text = e(p.get("cta_text", "Send a link or describe one recurring task. We reply within two business days with one observation, a suggested fix and a price."))
+    if p["type"] == "service":
+        cta_block = f"""<aside class="page-cta" id="quick-intake" aria-label="Request a free check">
+<div class="page-cta-grid">
+<div>
+<span class="mono">FREE CHECK · NO OBLIGATION</span>
+<h2>{cta_title}</h2>
+<p>{cta_text}</p>
+<p class="preview-note" style="text-align:left;margin-top:0;">Prefer email? <a class="text-link" href="mailto:jason@declank.ai">jason@declank.ai</a></p>
+</div>
+<form class="inline-ad-form" action="https://formsubmit.co/jason@declank.ai" method="post">
+<input type="hidden" name="_subject" value="Inquiry from declank.ai/{e(p['slug'])}">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="page" value="{e(p['short'])}">
+<div class="field"><label for="pf-name">Your name</label><input id="pf-name" name="name" required autocomplete="name" placeholder="First and last"></div>
+<div class="field"><label for="pf-email">Work email</label><input id="pf-email" name="email" type="email" required autocomplete="email" placeholder="you@yourbusiness.com"></div>
+<div class="field"><label for="pf-note">What task or team question should we look at?</label><textarea id="pf-note" name="note" rows="3" required placeholder="A couple sentences or a link is plenty."></textarea></div>
+<button class="btn" type="submit">Request Free Check <span aria-hidden="true">↗</span></button>
+</form>
+</div>
+</aside>"""
+    else:
+        cta_block = f"""<aside class="page-cta" aria-label="Free check">
+<span class="mono">FREE CHECK · NO OBLIGATION</span>
+<h2>{cta_title}</h2>
+<p>{cta_text}</p>
+<a class="btn" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a>
+</aside>"""
+
     return TEMPLATE.format(
         title=e(p["title"]), description=e(p["description"]), url=p["url"], slug=p["slug"],
         og_type="article" if p["type"] == "answer" else "website",
         jsonld=build_jsonld(p, by_slug), header=HEADER, footer=FOOTER, crumbs=crumbs,
         eyebrow=e(p["eyebrow"]), h1=e(p["h1"]), lead=e(p["lead"]), glance=glance, body=body,
-        cta_title=e(p.get("cta_title", "What would you like off your desk?")),
-        cta_text=e(p.get("cta_text", "Send a link or describe one recurring task. We reply within two business days with one observation, a suggested fix and a price.")),
+        cta_block=cta_block,
         related=related,
     )
 

@@ -12,6 +12,61 @@ document.querySelectorAll('[data-answer]').forEach(b=>b.addEventListener('click'
 const signTabs=[...document.querySelectorAll('.sign-tab')];
 function showSign(tab,focus){signTabs.forEach(t=>{const on=t===tab;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});if(focus)tab.focus();}
 signTabs.forEach((tab,i)=>{tab.addEventListener('click',()=>showSign(tab));tab.addEventListener('keydown',e=>{const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];let next=null;if(k)next=signTabs[(i+k+signTabs.length)%signTabs.length];else if(e.key==='Home')next=signTabs[0];else if(e.key==='End')next=signTabs[signTabs.length-1];if(next){e.preventDefault();showSign(next,true);}});});
+
+// Diagnostic Bench tabs ("Pull Into a Bay")
+const diagTabs=[...document.querySelectorAll('.diag-btn')];
+function showDiag(tab,focus){diagTabs.forEach(t=>{const on=t===tab;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;const panel=document.getElementById(t.getAttribute('aria-controls'));if(panel)panel.hidden=!on;});if(focus)tab.focus();}
+diagTabs.forEach((tab,i)=>{tab.addEventListener('click',()=>showDiag(tab));tab.addEventListener('keydown',e=>{const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];let next=null;if(k)next=diagTabs[(i+k+diagTabs.length)%diagTabs.length];else if(e.key==='Home')next=diagTabs[0];else if(e.key==='End')next=diagTabs[diagTabs.length-1];if(next){e.preventDefault();showDiag(next,true);}});});
+
+// Voice example mini-switcher inside Symptom 03
+const voiceSamples={
+  dental:{beforeLabel:'SLOP · DENTAL OFFICE REVIEW REPLY',before:'“Thank you for your valuable feedback. We strive to provide exceptional care.”',afterLabel:'DECLANKED · 20 SECONDS WITH A SHARED PROMPT',after:'“Thanks for the kind words about our front desk, Ruben. We’ll pass them along to the team.”'},
+  cleaner:{beforeLabel:'SLOP · DRY CLEANER INSTAGRAM CAPTION',before:'“Elevate your wardrobe with our premium garment care solutions!”',afterLabel:'DECLANKED · SOUNDS LIKE A REAL SHOP',after:'“Wine on the white shirt? Bring it in before it sets. We’ve saved worse.”'},
+  restaurant:{beforeLabel:'SLOP · TUESDAY LUNCH SPECIAL POST',before:'“Indulge in a symphony of flavors with our exquisite new seasonal menu.”',afterLabel:'DECLANKED · TUCSON HUMAN VOICE',after:'“Hatch chiles are in. The green chile burger is back through October, or until we run out.”'}
+};
+document.querySelectorAll('.voice-chip').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const data=voiceSamples[btn.dataset.voice];
+    if(!data)return;
+    document.querySelectorAll('.voice-chip').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+    const beforeEl=$('#voice-before'),afterEl=$('#voice-after');
+    if(beforeEl){beforeEl.replaceChildren();const b=document.createElement('b');b.textContent=data.beforeLabel;beforeEl.append(b,data.before);}
+    if(afterEl){afterEl.replaceChildren();const b=document.createElement('b');b.textContent=data.afterLabel;afterEl.append(b,data.after);}
+  });
+});
+
+// Sync intake submit button label to selected radio + allow Diagnostic Bench buttons to pre-fill ticket
+const intakeSubmit=$('#intake-submit');
+const submitLabels={'AI Checkup':'Request Free AI Checkup ↗','Team Training':'Ask About Team Training ↗','Slop Check':'Request Free Slop Check ↗','Not sure':'Request Free Check ↗'};
+function syncSubmitLabel(){
+  const checked=document.querySelector('#intake-form input[name="check"]:checked');
+  if(intakeSubmit&&checked&&submitLabels[checked.value])intakeSubmit.textContent=submitLabels[checked.value];
+}
+document.querySelectorAll('#intake-form input[name="check"]').forEach(r=>r.addEventListener('change',syncSubmitLabel));
+syncSubmitLabel();
+
+const prefillPresets={
+  training:{radio:'Team Training',concerns:['Team training'],tag:'INTAKE · TEAM TRAINING',placeholder:'How big is your team, and what everyday tasks do you want everyone using AI for?'},
+  workflow:{radio:'AI Checkup',concerns:['Automations','Quick Repair'],tag:'INTAKE · WORKFLOW',placeholder:'What repetitive office task or inquiry loop is eating up the most time each week?'},
+  slop:{radio:'Slop Check',concerns:['Review replies'],tag:'INTAKE · SLOP CHECK',placeholder:'Drop a link to your website, Google reviews, or social page—or paste one message that sounds off.'},
+  start:{radio:'AI Checkup',concerns:['Quick Repair'],tag:'INTAKE · AI CHECKUP',placeholder:'Which tools are you already paying for, and what feels clunkier than it should be?'}
+};
+document.querySelectorAll('[data-prefill]').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const cfg=prefillPresets[btn.dataset.prefill];
+    if(!cfg)return;
+    const radio=document.querySelector('#intake-form input[name="check"][value="'+cfg.radio+'"]');
+    if(radio){radio.checked=true;syncSubmitLabel();}
+    document.querySelectorAll('#intake-form input[name="concerns[]"]').forEach(cb=>{cb.checked=cfg.concerns.includes(cb.value);});
+    const note=$('#note');if(note)note.placeholder=cfg.placeholder;
+    const tag=$('#intake-tag');if(tag)tag.textContent=cfg.tag;
+    const shell=$('#form-shell');
+    if(shell){shell.classList.add('is-prefilled');setTimeout(()=>shell.classList.remove('is-prefilled'),2200);}
+    const target=$('#slop-check');
+    if(target)target.scrollIntoView({behavior:'smooth'});
+    setTimeout(()=>{if($('#name'))$('#name').focus({preventScroll:true});},450);
+  });
+});
 const c=$('#scene'),ctx=c.getContext('2d');ctx.imageSmoothingEnabled=false;
 let reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,moving=!reduced,visible=true,lampOn=true,frame=0,clock=0;
 

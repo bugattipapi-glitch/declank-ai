@@ -18,6 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Pixelify+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/pages.css">
+<link rel="stylesheet" href="/radical-fork.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -105,7 +106,7 @@
 </head>
 <body class="scanlines">
 <a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="/" aria-label="Replicant Repair home"><span class="eye-mark" aria-hidden="true"><i></i><i></i></span><span class="brand-name" aria-hidden="true">rEPLICANT<span>rEPAIr</span></span></a><div class="nav-links" id="nav-links"><a href="/slop-check">Free checks</a><a href="/#repairs">Repairs</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/#about">The human</a></div><a class="btn small" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">MENU +</button></nav></header>
+<header><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="/" aria-label="Replicant Repair home"><img src="/assets/logo.svg" alt="Replicant Repair" class="wordmark-svg" width="213" height="44"></a><div class="nav-links" id="nav-links"><a href="/#bench">Diagnose</a><a href="/#week">A normal week</a><a href="/#repairs">Shop rates</a><a href="/#about">The human</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/#slop-check" class="mobile-nav-cta">Free AI Checkup ↗</a></div><a class="btn small" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">MENU +</button></nav></header>
 <main id="main" class="page">
 <div class="wrap page-wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#slop-check">Free checks</a> <span aria-hidden="true">/</span> <span aria-current="page">AI Checkup</span></nav>
@@ -139,11 +140,24 @@
 <h2>How we handle your information</h2>
 <p>We don't need customer data for a Checkup. When we do build something, customer details stay in your own accounts and we don't paste them into AI tools. Financial, legal and health records stay out of every AI tool.</p>
 </div>
-<aside class="page-cta" aria-label="Free check">
+<aside class="page-cta" id="quick-intake" aria-label="Request a free check">
+<div class="page-cta-grid">
+<div>
 <span class="mono">FREE CHECK · NO OBLIGATION</span>
 <h2>Tell us what keeps landing on your desk</h2>
 <p>Pick &quot;How we work&quot; on the form and describe one task. A sentence is plenty.</p>
-<a class="btn" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a>
+<p class="preview-note" style="text-align:left;margin-top:0;">Prefer email? <a class="text-link" href="mailto:jason@declank.ai">jason@declank.ai</a></p>
+</div>
+<form class="inline-ad-form" action="https://formsubmit.co/jason@declank.ai" method="post">
+<input type="hidden" name="_subject" value="Inquiry from declank.ai/ai-checkup">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="page" value="AI Checkup">
+<div class="field"><label for="pf-name">Your name</label><input id="pf-name" name="name" required autocomplete="name" placeholder="First and last"></div>
+<div class="field"><label for="pf-email">Work email</label><input id="pf-email" name="email" type="email" required autocomplete="email" placeholder="you@yourbusiness.com"></div>
+<div class="field"><label for="pf-note">What task or team question should we look at?</label><textarea id="pf-note" name="note" rows="3" required placeholder="A couple sentences or a link is plenty."></textarea></div>
+<button class="btn" type="submit">Request Free Check <span aria-hidden="true">↗</span></button>
+</form>
+</div>
 </aside>
 <nav class="related" aria-label="Related pages"><span class="mono">KEEP READING</span><ul><li><a href="/slop-check">Slop Check <span aria-hidden="true">→</span></a></li><li><a href="/workflow-repair">Automations <span aria-hidden="true">→</span></a></li><li><a href="/ai-training">AI training <span aria-hidden="true">→</span></a></li><li><a href="/answers/how-small-businesses-use-ai">How small businesses use AI <span aria-hidden="true">→</span></a></li></ul></nav>
 </div>
