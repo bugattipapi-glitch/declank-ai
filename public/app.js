@@ -189,7 +189,35 @@ new IntersectionObserver(entries=>{if(entries[0].isIntersecting)$('#mobile-cta')
 const neonSign=$('#tucson-neon'),neonCanvas=$('#neon-sign'),neonContext=neonCanvas.getContext('2d');
 neonContext.imageSmoothingEnabled=false;
 function drawPersistentCactus(){const image=cactusFrames[cactusState];if(!image.complete||!image.naturalWidth)return;neonContext.clearRect(0,0,78,236);neonContext.drawImage(image,0,0,78,236);}
-function updatePersistentNeon(){const hero=$('.hero').getBoundingClientRect();neonSign.classList.toggle('in-hero',hero.bottom>260);}
+function updatePersistentNeon(){
+const hero=$('.hero').getBoundingClientRect();
+const mobile=mobileScene.matches;
+const vh=window.innerHeight;
+if(mobile){
+  // Plant the cactus pole right on the mobile street inside the 500px cartoon scene
+  // (never floating above the cartoon image), then pin & shift downward as the user scrolls past.
+  const neonH=377.6;
+  const plantedTop=hero.bottom-neonH-8;
+  const restTop=vh-neonH-70;
+  const top=Math.max(restTop,plantedTop);
+  neonSign.style.top=Math.round(top)+'px';
+  neonSign.style.bottom='auto';
+  const progress=Math.max(0,Math.min(1,(restTop-plantedTop)/220));
+  neonSign.style.opacity=(0.95-progress*(0.95-0.16)).toFixed(3);
+}else{
+  // Desktop: start stagnant on the hero street in front of the mountains,
+  // then shift smoothly downward into the fixed left-side resting spot as you scroll.
+  const neonH=604.16;
+  const plantedTop=hero.bottom-neonH+16;
+  const restTop=vh-neonH+120;
+  const scrollT=Math.max(0,Math.min(1,window.scrollY/280));
+  const top=plantedTop+(restTop-plantedTop)*scrollT;
+  neonSign.style.top=Math.round(top)+'px';
+  neonSign.style.bottom='auto';
+  const fadeT=Math.max(0,Math.min(1,(window.scrollY-140)/260));
+  neonSign.style.opacity=(0.92-fadeT*(0.92-0.2)).toFixed(3);
+}
+}
 function layout(){c.height=mobileScene.matches?500:432;ctx.imageSmoothingEnabled=false;layoutScene();updatePersistentNeon();scene();}
 window.addEventListener('scroll',updatePersistentNeon,{passive:true});
 window.addEventListener('resize',layout);layout();if(document.fonts)document.fonts.ready.then(layout);

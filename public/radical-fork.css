@@ -24,16 +24,11 @@ h1, h2, h3, .rate-price, .diag-code {
   font-feature-settings: "liga" 0, "clig" 0;
 }
 
-/* Neon cactus keeps its exact original left-side location & scroll behavior,
-   showing brightly in front of the mountain background at the top of the page
-   and easing back to its subtle .2 opacity down the rest of the page. */
+/* Neon cactus starts planted on the hero street in front of the mountains (never above the cartoon),
+   then shifts smoothly downward & fades to its subtle background opacity as you scroll past the hero. */
 .tucson-neon {
-  opacity: 0.2;
-  transition: opacity 0.35s ease;
-}
-
-.tucson-neon.in-hero {
-  opacity: 0.85;
+  opacity: 0.92;
+  will-change: top, opacity;
 }
 
 .hero .hero-copy {
@@ -45,10 +40,8 @@ h1, h2, h3, .rate-price, .diag-code {
     z-index: 1;
   }
   .tucson-neon {
-    opacity: 0.16;
-  }
-  .tucson-neon.in-hero {
-    opacity: 0.72;
+    left: -26px;
+    opacity: 0.95;
   }
 }
 
