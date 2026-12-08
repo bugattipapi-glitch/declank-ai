@@ -45,6 +45,15 @@
       ]
     },
     {
+      "source": "/library-data/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/site.webmanifest",
       "headers": [
         {

@@ -37,6 +37,18 @@ After editing, run `python3 site-src/build.py` (needs the `markdown` and `pyyaml
 
 Prices live in four places: the homepage, its structured data, `site-src/llms-intro.md` and the service pages in `site-src/pages/`. Change them together.
 
+## Customer library (/library, password-protected)
+
+`/library` lists every library title publicly; opening a file takes the customer password. The files are stored encrypted in `public/library-data/`, so this public repository never holds them in readable form, and the password isn't stored anywhere in it. Visitors' browsers decrypt the files after they enter the password, and the page remembers the unlock on that device until they press Lock.
+
+- `library-src/`: the readable markdown, one file per entry (a folder becomes one entry, shown by its `README.md` and downloaded as a zip). It's git-ignored. On a fresh checkout, recreate it with `python3 site-src/library.py unpack`.
+- After editing: run `python3 site-src/library.py`, then `python3 site-src/build.py`, and commit what they write in `public/` (`library.html`, `library.md`, `library-data/`).
+- Both library commands ask for the password, or read it from `LIBRARY_PASSWORD`. Capital letters don't matter.
+- To change the password: unpack with the old one, build with the new one, commit. Anyone unlocked will need the new password.
+- Each library file starts with a header (`title`, `section`, `summary`, `time`, `works_with`, `updated`); the build reads it for the catalog.
+- `public/library.js` and `public/library.css` run the page; `site-src/library.py` writes it. Needs the `cryptography` Python package as well as `markdown` and `pyyaml`.
+- How safe it is: this keeps casual visitors and search engines out. Anyone with the password can pass files on, and a short password can be guessed by someone determined. Keep anything private out of the library.
+
 ## Preview status
 
 The live intake form posts to FormSubmit for delivery to jason@declank.ai. The destination inbox must confirm FormSubmit’s activation email once. The email field sets the reply address. Search engines and AI assistants are allowed to crawl the site (`public/robots.txt`). Vercel still marks branch previews as noindex on its own. The custom domain is not connected by this project configuration.

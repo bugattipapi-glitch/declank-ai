@@ -46,7 +46,7 @@ HEADER = """<a class="skip" href="#main">Skip to content</a>
 <header><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="/" aria-label="Replicant Repair home"><img src="/assets/logo.svg" alt="Replicant Repair" class="wordmark-svg" width="213" height="44"></a><div class="nav-links" id="nav-links"><a href="/#bench">Diagnose</a><a href="/#week">A normal week</a><a href="/#repairs">Shop rates</a><a href="/#about">The human</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/#slop-check" class="mobile-nav-cta">Free AI Checkup ↗</a></div><a class="btn small" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">MENU +</button></nav></header>"""
 
 FOOTER = f"""<footer><div class="wrap footer-grid"><div><strong>Human-finished in Tucson.</strong><span>© 2026 Replicant Repair · declank.ai</span></div><div class="footer-controls"><span>BASED IN TUCSON, ARIZONA</span></div></div>
-<div class="wrap footer-more"><nav class="footer-links" aria-label="Site pages"><a href="/slop-check">Slop Check</a><a href="/ai-checkup">AI Checkup</a><a href="/quick-repair">Quick Repair</a><a href="/content-repair">Content repair</a><a href="/workflow-repair">Automations</a><a href="/ai-training">AI training</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/llms.txt">For AI assistants</a></nav><p class="footer-area">Serving {AREA}, and businesses anywhere remotely. Email <a href="mailto:jason@declank.ai">jason@declank.ai</a>.</p></div></footer>"""
+<div class="wrap footer-more"><nav class="footer-links" aria-label="Site pages"><a href="/slop-check">Slop Check</a><a href="/ai-checkup">AI Checkup</a><a href="/quick-repair">Quick Repair</a><a href="/content-repair">Content repair</a><a href="/workflow-repair">Automations</a><a href="/ai-training">AI training</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/library">Customer library</a><a href="/llms.txt">For AI assistants</a></nav><p class="footer-area">Serving {AREA}, and businesses anywhere remotely. Email <a href="mailto:jason@declank.ai">jason@declank.ai</a>.</p></div></footer>"""
 
 TEMPLATE = """<!doctype html>
 <html lang="en">
@@ -321,6 +321,9 @@ def main():
 
     # sitemap.xml
     urls = [(SITE + "/", last_changed(PUBLIC / "index.html"))] + [(p["url"], p["changed"]) for p in pages]
+    library = PUBLIC / "library.html"  # built separately by site-src/library.py
+    if library.exists():
+        urls.append((SITE + "/library", last_changed(library)))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n  </url>" for u, d in urls]
     sm.append("</urlset>")
@@ -336,7 +339,10 @@ def main():
         lt += [f"## {heading}", ""]
         lt += [f"- [{p['short']}]({p['url']}.md): {p['description']}" for p in pages if p["type"] == kind]
         lt.append("")
-    lt += ["## Optional", "", f"- [Everything on this site in one file]({SITE}/llms-full.txt)", f"- [Homepage]({SITE}/)", ""]
+    lt += ["## Optional", "", f"- [Everything on this site in one file]({SITE}/llms-full.txt)", f"- [Homepage]({SITE}/)"]
+    if library.exists():
+        lt.append(f"- [Customer library]({SITE}/library.md): titles of the templates and guides that come with every job; opening the files takes the customer password")
+    lt.append("")
     (PUBLIC / "llms.txt").write_text("\n".join(lt))
 
     order = [p for k in ("service", "answer", "faq") for p in pages if p["type"] == k]

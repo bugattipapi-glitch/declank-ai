@@ -61,3 +61,4 @@ Larger projects are 50% up front and 50% on delivery. Every build ends with a ha
 
 - [Everything on this site in one file](https://www.declank.ai/llms-full.txt)
 - [Homepage](https://www.declank.ai/)
+- [Customer library](https://www.declank.ai/library.md): titles of the templates and guides that come with every job; opening the files takes the customer password
