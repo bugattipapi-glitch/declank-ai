@@ -42,8 +42,9 @@ HEAD_EXTRA = f"""<meta property="og:image" content="{SITE}/assets/share.jpg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">"""
 
+# Keep the menu in step with the homepage's hand-written menu in public/index.html.
 HEADER = """<a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="/" aria-label="Replicant Repair home"><img src="/assets/logo.svg" alt="Replicant Repair" class="wordmark-svg" width="213" height="44"></a><div class="nav-links" id="nav-links"><a href="/#bench">Diagnose</a><a href="/#week">A normal week</a><a href="/#repairs">Shop rates</a><a href="/#about">The human</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/#slop-check" class="mobile-nav-cta">Free AI Checkup ↗</a></div><a class="btn small" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">MENU +</button></nav></header>"""
+<header><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="/" aria-label="Replicant Repair home"><img src="/assets/logo.svg" alt="Replicant Repair" class="wordmark-svg" width="213" height="44"></a><div class="nav-links" id="nav-links"><a href="/#bench">Diagnose</a><a href="/#week">A normal week</a><a href="/#repairs">Shop rates</a><a href="/#about">The human</a><a href="/faq">FAQ</a><a href="/library">Library</a><a href="https://replicant-repair-shop.fourthwall.com/">Merch</a><a href="/#slop-check" class="mobile-nav-cta">Free AI Checkup ↗</a></div><a class="btn small" href="/#slop-check">Free AI Checkup <span aria-hidden="true">↗</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">MENU +</button></nav></header>"""
 
 FOOTER = f"""<footer><div class="wrap footer-grid"><div><strong>Human-finished in Tucson.</strong><span>© 2026 Replicant Repair · declank.ai</span></div><div class="footer-controls"><span>BASED IN TUCSON, ARIZONA</span></div></div>
 <div class="wrap footer-more"><nav class="footer-links" aria-label="Site pages"><a href="/slop-check">Slop Check</a><a href="/ai-checkup">AI Checkup</a><a href="/quick-repair">Quick Repair</a><a href="/content-repair">Content repair</a><a href="/workflow-repair">Automations</a><a href="/ai-training">AI training</a><a href="/answers">Answers</a><a href="/faq">FAQ</a><a href="/library">Customer library</a><a href="/llms.txt">For AI assistants</a></nav><p class="footer-area">Serving {AREA}, and businesses anywhere remotely. Email <a href="mailto:jason@declank.ai">jason@declank.ai</a>.</p></div></footer>"""
@@ -220,10 +221,12 @@ def render(p, by_slug):
         glance = f'<dl class="glance" aria-label="At a glance">{rows}</dl>'
 
     body = md_to_html(p["body_md"])
-    if p["type"] == "hub":
+    if p.get("lists"):
         cards = "".join(
             f'<li><a href="/{s}"><strong>{e(by_slug[s]["h1"])}</strong><span>{e(by_slug[s]["description"])}</span></a></li>'
             for s in p["lists"])
+        if p["type"] != "hub":
+            body += f'\n<h2 id="longer-answers">{e(p.get("lists_heading", "More answers"))}</h2>'
         body += f'<ul class="answer-list">{cards}</ul>'
 
     related = ""
@@ -298,8 +301,10 @@ def page_markdown(p):
     if p.get("glance"):
         lines.append("")
     lines.append(p["body_md"])
-    if p["type"] == "hub":
+    if p.get("_lists"):
         lines.append("")
+        if p["type"] != "hub":
+            lines += [f"## {p.get('lists_heading', 'More answers')}", ""]
         lines += [f"- [{q['h1']}]({q['url']}): {q['description']}" for q in p["_lists"]]
     lines += ["", "---", f"Free check: {SITE}/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona"]
     return "\n".join(lines) + "\n"
@@ -349,6 +354,13 @@ def main():
     full = [intro, ""] + [page_markdown(p) for p in order]
     (PUBLIC / "llms-full.txt").write_text("\n\n".join(full))
     (PUBLIC / "404.html").write_text(render_404())
+
+    # The library page is built by site-src/library.py (it needs the password); keep its menu and footer current here.
+    if library.exists():
+        page = library.read_text()
+        page = re.sub(r'<a class="skip".*?</header>', lambda _: HEADER, page, count=1, flags=re.S)
+        page = re.sub(r"<footer>.*?</footer>", lambda _: FOOTER, page, count=1, flags=re.S)
+        library.write_text(page)
     print(f"Built {len(pages)} pages, sitemap ({len(urls)} URLs), llms.txt and llms-full.txt")
 
 

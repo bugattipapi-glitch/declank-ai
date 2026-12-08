@@ -510,6 +510,8 @@ Source: https://www.declank.ai/faq
 
 > The questions we hear most, answered plainly. If yours isn't here, ask us directly.
 
+Want more depth? The [longer answers](#longer-answers) at the bottom of this page cover how small businesses use AI, spotting slop, robotic review replies, what AI help costs and getting recommended by ChatGPT.
+
 ## About us
 
 ### What does Replicant Repair do?
@@ -597,6 +599,14 @@ We don't promise to identify who or what wrote it. We look at how it reads, whic
 ### Is there anything you don't take on?
 
 Yes. We don't do monthly content or retainers, custom software, websites that need heavy custom features, or work involving patient records, client financial or legal records, or payment data. We also don't offer Spanish-language or bilingual work at this time. If that's what you need, we're happy to point you to someone who does.
+
+## Longer answers
+
+- [How can a small business in Tucson actually use AI?](https://www.declank.ai/answers/how-small-businesses-use-ai): Start with one task you repeat every week. AI helps most with customer messages, repetitive office work and team habits. Examples, and where not to use it.
+- [What is AI slop, and how do you spot it on a business's page?](https://www.declank.ai/answers/what-is-ai-slop): AI slop is low-effort content customers can feel: generic captions, copy-paste review replies, fake-looking photos. Six signs and the fix for each.
+- [Why do our review replies sound robotic, and how do we fix them?](https://www.declank.ai/answers/why-review-replies-sound-robotic): Review replies sound robotic when one template gets pasted everywhere. Name a real detail, keep it short and have a person send it. Examples inside.
+- [How much does AI help cost for a small business?](https://www.declank.ai/answers/ai-help-cost): From free to a few thousand dollars, always as a fixed price agreed before work starts. Most businesses start with a free check and a Quick Repair from $150.
+- [How does a local business get recommended by ChatGPT and Google's AI?](https://www.declank.ai/answers/get-recommended-by-chatgpt): AI assistants pick local businesses using Google profiles, reviews, directory listings and clear service pages. A checklist and a 10-minute self-test.
 
 ---
 Free check: https://www.declank.ai/#slop-check · jason@declank.ai · Replicant Repair, Tucson, Arizona

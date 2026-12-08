@@ -8,7 +8,11 @@ eyebrow: BEFORE YOU ASK
 h1: Frequently asked questions
 lead: The questions we hear most, answered plainly. If yours isn't here, ask us directly.
 related: [answers, slop-check, ai-checkup]
+lists: [answers/how-small-businesses-use-ai, answers/what-is-ai-slop, answers/why-review-replies-sound-robotic, answers/ai-help-cost, answers/get-recommended-by-chatgpt]
+lists_heading: Longer answers
 ---
+Want more depth? The [longer answers](#longer-answers) at the bottom of this page cover how small businesses use AI, spotting slop, robotic review replies, what AI help costs and getting recommended by ChatGPT.
+
 ## About us
 
 ### What does Replicant Repair do?

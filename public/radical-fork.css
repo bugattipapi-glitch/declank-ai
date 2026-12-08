@@ -139,6 +139,61 @@ h1, h2, h3, .rate-price, .diag-code {
   }
 }
 
+/* Menu items and the header button never break across lines. */
+.nav-links a,
+.nav > .btn {
+  white-space: nowrap;
+}
+
+/* Small laptops: tighter spacing so the menu fits on one line. */
+@media (min-width: 1001px) and (max-width: 1120px) {
+  .nav {
+    gap: 16px;
+  }
+
+  .nav-links {
+    gap: 14px;
+    font-size: 13px;
+  }
+}
+
+/* Tablets: too narrow for the full menu, so use the MENU button and keep the Free AI Checkup button visible. */
+@media (min-width: 768px) and (max-width: 940px) {
+  .menu {
+    display: block;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 84px;
+    padding: 14px 0;
+    gap: 14px 18px;
+  }
+
+  .nav-links {
+    display: none;
+    order: 4;
+    width: 100%;
+    padding: 16px 0 6px;
+    border-top: 1px solid #2c3e52;
+  }
+
+  .nav-links.open {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .nav-links.open a {
+    display: block;
+    padding: 10px 12px;
+    background: #121b2b;
+    border: 1px solid #2c3848;
+    font-size: 15px;
+  }
+}
+
 /* 3. Hero Refinements (keeps original #scene canvas intact) */
 .hero h1 {
   font-size: clamp(40px, 4.3vw, 60px);

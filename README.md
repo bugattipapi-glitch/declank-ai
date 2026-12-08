@@ -23,6 +23,7 @@ Open http://127.0.0.1:4173.
 - `public/pages.css`, `public/pages.js`: styles and the mobile menu for the inner pages
 - Structured business data (schema.org JSON-LD) lives in the `<head>` of `public/index.html`; keep its prices in step with the page
 - `vercel.json`: static deployment configuration, with `public` as the output directory
+- The top menu is written in two places: `public/index.html` (homepage) and `HEADER` in `site-src/build.py` (every other page). Change both, then run the build.
 
 There is no package installation or build step. Import this repository into Vercel using the Other preset. Git integration can deploy changes from the production branch and create previews for other branches.
 
